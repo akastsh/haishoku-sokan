@@ -14,33 +14,33 @@ Browse every palette at [haishokusokan.com](https://www.haishokusokan.com).
 ### Claude Code
 
 ```
-/plugin marketplace add cmdux-sh/haishoku-sokan
+/plugin marketplace add akastsh/haishoku-sokan
 /plugin install haishoku-sokan@haishoku-sokan
 ```
 
-Or from a terminal: `claude plugin marketplace add cmdux-sh/haishoku-sokan && claude plugin install haishoku-sokan@haishoku-sokan`.
+Or from a terminal: `claude plugin marketplace add akastsh/haishoku-sokan && claude plugin install haishoku-sokan@haishoku-sokan`.
 
 ### Claude (web, desktop and mobile)
 
 1. Add the server: **Settings → Connectors → Add custom connector**, with the URL `https://www.haishokusokan.com/api/mcp`.
-2. Add the skill: download `haishoku-sokan.zip` from the [latest release](https://github.com/cmdux-sh/haishoku-sokan/releases/latest) and upload it in **Settings → Capabilities → Skills**.
+2. Add the skill: download `haishoku-sokan.zip` from the [latest release](https://github.com/akastsh/haishoku-sokan/releases/latest) and upload it in **Settings → Capabilities → Skills**.
 
 ### Codex and the ChatGPT desktop app
 
 ```
-codex plugin marketplace add cmdux-sh/haishoku-sokan
+codex plugin marketplace add akastsh/haishoku-sokan
 ```
 
 Then open the Plugins Directory (`/plugins` in Codex), choose the Haishoku Sōkan marketplace and install the plugin.
 
 ### VS Code and GitHub Copilot
 
-Run **Chat: Install Plugin from Source** from the Command Palette and enter `https://github.com/cmdux-sh/haishoku-sokan`. Plugins need the `chat.plugins.enabled` setting.
+Run **Chat: Install Plugin from Source** from the Command Palette and enter `https://github.com/akastsh/haishoku-sokan`. Plugins need the `chat.plugins.enabled` setting.
 
 ### Cursor
 
 ```
-git clone https://github.com/cmdux-sh/haishoku-sokan ~/.cursor/plugins/local/haishoku-sokan
+git clone https://github.com/akastsh/haishoku-sokan ~/.cursor/plugins/local/haishoku-sokan
 ```
 
 Then reload Cursor. Team admins can instead import the repository into a team marketplace.
@@ -48,13 +48,13 @@ Then reload Cursor. Team admins can instead import the repository into a team ma
 ### Antigravity
 
 ```
-agy plugin install https://github.com/cmdux-sh/haishoku-sokan
+agy plugin install https://github.com/akastsh/haishoku-sokan
 ```
 
 ### Gemini CLI
 
 ```
-gemini extensions install https://github.com/cmdux-sh/haishoku-sokan
+gemini extensions install https://github.com/akastsh/haishoku-sokan
 ```
 
 ### Any other agent
@@ -62,7 +62,7 @@ gemini extensions install https://github.com/cmdux-sh/haishoku-sokan
 Add the skill with [`skills`](https://skills.sh):
 
 ```
-npx skills add cmdux-sh/haishoku-sokan
+npx skills add akastsh/haishoku-sokan
 ```
 
 And add the MCP server in your app's settings: `https://www.haishokusokan.com/api/mcp`, Streamable HTTP, no sign-in.

@@ -8,7 +8,7 @@
       "name": "haishoku-sokan",
       "source": {
         "source": "url",
-        "url": "https://github.com/cmdux-sh/haishoku-sokan.git",
+        "url": "https://github.com/akastsh/haishoku-sokan.git",
         "ref": "main"
       },
       "policy": {
