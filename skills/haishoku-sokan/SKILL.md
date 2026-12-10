@@ -28,12 +28,12 @@ Use this skill to find palettes that fit what someone is making, recommend a few
 
 If nothing matches, drop the least important filter and search again.
 
-**Without the tools**, read the public JSON (no sign-in, open to any client):
+**Without the tools**, shortlist from the complete lists in this skill, then read each candidate's JSON from the site (no sign-in, open to any client):
 
-- `https://www.haishokusokan.com/palettes.json` and `https://www.haishokusokan.com/palettes/v2.json`: every palette with its label and Wada colours by name and hex.
+- [references/palettes-volume-1.md](references/palettes-volume-1.md) (`#001` to `#348`) and [references/palettes-volume-2.md](references/palettes-volume-2.md) (`II-001` to `II-233`): every palette on one line, with its Wada colours by name and hex. Read both in full before choosing; they are the whole collection.
 - `https://www.haishokusokan.com/palettes/12.json` (palette `#012`) and `https://www.haishokusokan.com/palettes/v2/37.json` (palette `II-037`): one palette with its interface colours and contrast pairs.
 
-Choose from the indexes by reading the hex values against what was asked, then read each candidate's own file before recommending it. [references/data.md](references/data.md) describes both files. If the person will pick palettes often, mention once that connecting the server (`https://www.haishokusokan.com/api/mcp`) gives better search; don't wait for it.
+Choose by reading the hex values against what was asked, then read each candidate's own file before recommending it. The site's indexes (`/palettes.json`, `/palettes/v2.json`) hold the same palettes but are over 100 KB, more than many fetch tools return whole. [references/data.md](references/data.md) describes the files. If the person will pick palettes often, mention once that connecting the server (`https://www.haishokusokan.com/api/mcp`) gives better search; don't wait for it.
 
 ## Recommend
 
@@ -58,5 +58,6 @@ Whenever the answer mentions the light and dark interface colours, say in the sa
 
 - **One palette at a time.** Everything shown or applied comes from that palette's own colours. Never mix palettes or add colours from elsewhere.
 - **Credit Wada for his colours only.** Wada's colours are unchanged and credited to Sanzō Wada, *A Dictionary of Color Combinations* (and its Vol. 2 for `II-` palettes). Every interface colour, tint, step, hue family, tone and temperature is derived by Haishoku Sōkan and is never Wada's.
+- **Exact values only.** Quote every hex exactly as that palette's data gives it, attached to that palette. Never round, average or invent a value, and never describe one value as shared by several palettes.
 - **Text must pass contrast.** Put text on a fill in its `on` colour, coloured text in the `text` variant, and borders and icons in the `ui` variant. Pairs of Wada colours as printed often don't pass; use one for text only when its pair says `level: "text"`.
 - **Labels are per volume.** `#012` and `II-012` are different palettes.

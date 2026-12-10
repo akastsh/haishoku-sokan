@@ -13,7 +13,7 @@ Drop the leading zeros in addresses. `#012` and `II-012` are different palettes.
 
 ## Indexes: `/palettes.json` and `/palettes/v2.json`
 
-About 120 KB each, one palette per line.
+About 120 KB and 105 KB, one palette per line: more than many fetch tools return whole. `palettes-volume-1.md` and `palettes-volume-2.md`, beside this file, list the same palettes and Wada colours in about 27 KB each.
 
 ```json
 {

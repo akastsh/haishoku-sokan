@@ -109,6 +109,12 @@ node evals/check-answers.mjs results-json.json
 
 Each case also runs without the plugin, as a baseline.
 
+## Maintaining
+
+- `node scripts/build-palette-lists.mjs` rewrites the skill's two palette lists (`references/palettes-volume-*.md`) from the site's indexes. Wada's colours don't change, so this is needed only if the site's data does.
+- `bash scripts/package-skill.sh` builds `dist/haishoku-sokan.zip` for Claude's skill upload, attached to each release.
+- The site serves the skill over MCP from a pinned copy; after changing the skill here, the site's repository pulls it again.
+
 ## Licence
 
 The skill, manifests and evals are under the [MIT licence](LICENSE). The palette data keeps the credit and terms above.

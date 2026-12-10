@@ -76,7 +76,15 @@ function route(tools) {
 function sections(answer) {
   const pattern = /(#[0-3]\d\d|II-[0-2]\d\d)\b/g;
   const found = [...answer.matchAll(pattern)];
-  return found.map((match, i) => ({ label: match[1], text: answer.slice(match.index, found[i + 1]?.index ?? answer.length) }));
+  // A label that only marks a range ("#295–#348", "II-223 onwards") names no palette to check.
+  const range = (match, i) => {
+    const after = answer.slice(match.index + match[0].length, found[i + 1]?.index ?? answer.length);
+    const before = answer.slice(found[i - 1] ? found[i - 1].index + found[i - 1][0].length : 0, match.index);
+    return /^\s*(?:–|—|-|to)\s*$/.test(after) || /^\s*(?:–|—|-|to)\s*$/.test(before) || /^\s*(?:onwards|and (?:up|later|on))\b/.test(after);
+  };
+  return found
+    .map((match, i) => ({ label: match[1], text: answer.slice(match.index, found[i + 1]?.index ?? answer.length), range: range(match, i) }))
+    .filter((section) => !section.range);
 }
 
 let problems = 0;
@@ -89,19 +97,33 @@ for (const testCase of result.cases) {
       const answer = trace?.answer ?? run.graders.find((grader) => grader.evidence)?.evidence ?? '';
       const issues = [];
       const recommended = new Set();
-      for (const { label, text } of sections(answer)) {
-        if (!palettes.has(label)) { issues.push(`${label} does not exist`); continue; }
-        recommended.add(label);
+      // Every colour a named palette has: its Wada colours and its derived light and dark ones.
+      const colours = async (label) => {
         const data = await detail(label);
-        const allowed = new Set(data.wadaColors.map((color) => color.hex.toLowerCase()));
+        const all = new Set(data.wadaColors.map((color) => color.hex.toLowerCase()));
         for (const mode of ['light', 'dark']) {
           const ui = data.interfaceColors[mode];
-          for (const value of Object.values(ui.neutral)) allowed.add(value.toLowerCase());
-          for (const color of ui.colors) for (const key of ['fill', 'onFill', 'ui', 'text', 'subtle']) allowed.add(color[key].toLowerCase());
+          for (const value of Object.values(ui.neutral)) all.add(value.toLowerCase());
+          for (const color of ui.colors) for (const key of ['fill', 'onFill', 'ui', 'text', 'subtle']) all.add(color[key].toLowerCase());
         }
+        return all;
+      };
+      const parts = sections(answer);
+      const named = new Map();
+      for (const { label } of parts) {
+        if (!palettes.has(label)) issues.push(`${label} does not exist`);
+        else if (!named.has(label)) named.set(label, await colours(label));
+      }
+      for (const label of named.keys()) recommended.add(label);
+      for (const { label, text } of parts) {
+        if (!named.has(label)) continue;
         for (const [hex] of text.matchAll(/#[0-9a-fA-F]{6}\b/g)) {
-          if (testCase.name === BRAND.case && hex.toLowerCase() === BRAND.hex) continue;
-          if (!allowed.has(hex.toLowerCase())) issues.push(`${hex} is not in ${label}`);
+          const value = hex.toLowerCase();
+          if (testCase.name === BRAND.case && value === BRAND.hex) continue;
+          if (named.get(label).has(value)) continue;
+          // A closing remark may quote another named palette's colour; a hex that is in none of them is the problem.
+          const other = [...named].find(([, set]) => set.has(value))?.[0];
+          if (!other) issues.push(`${hex} is in none of the palettes named (found after ${label})`);
         }
       }
       if (testCase.name === BRAND.case) {
