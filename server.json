@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.haishokusokan/haishoku-sokan",
+  "title": "Haishoku Sōkan",
+  "description": "Sanzō Wada's 581 colour palettes, with light and dark interface colours for apps and websites.",
+  "version": "2.2.0",
+  "websiteUrl": "https://www.haishokusokan.com",
+  "repository": {
+    "url": "https://github.com/cmdux-sh/haishoku-sokan",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://www.haishokusokan.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] },
+    { "src": "https://www.haishokusokan.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.haishokusokan.com/api/mcp"
+    }
+  ]
+}

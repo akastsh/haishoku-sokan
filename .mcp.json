@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "haishoku-sokan": {
+      "type": "http",
+      "url": "https://www.haishokusokan.com/api/mcp"
+    }
+  }
+}

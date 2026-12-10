@@ -1,0 +1,20 @@
+{
+  "name": "haishoku-sokan",
+  "owner": {
+    "name": "Haishoku Sōkan",
+    "url": "https://www.haishokusokan.com"
+  },
+  "metadata": {
+    "description": "The Haishoku Sōkan plugin: Sanzō Wada's palettes for interfaces."
+  },
+  "plugins": [
+    {
+      "name": "haishoku-sokan",
+      "source": "./",
+      "description": "Colour palettes from Sanzō Wada's A Dictionary of Color Combinations (581 palettes), with light and dark interface colours derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
+      "version": "1.0.0",
+      "category": "design",
+      "homepage": "https://www.haishokusokan.com"
+    }
+  ]
+}

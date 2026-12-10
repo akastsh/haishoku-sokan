@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "haishoku-sokan",
+  "displayName": "Haishoku Sōkan",
+  "version": "1.0.0",
+  "description": "Colour palettes from Sanzō Wada's A Dictionary of Color Combinations (581 palettes), with light and dark interface colours derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Suggest a calm, accessible palette for my habit-tracker app",
+    "Find Wada palettes close to our brand colour #e0732c",
+    "Apply palette #012 to this project as a Tailwind theme"
+  ],
+  "author": {
+    "name": "Haishoku Sōkan",
+    "url": "https://www.haishokusokan.com"
+  },
+  "homepage": "https://www.haishokusokan.com",
+  "repository": "https://github.com/cmdux-sh/haishoku-sokan",
+  "license": "MIT",
+  "keywords": [
+    "colour",
+    "color",
+    "palette",
+    "design",
+    "theme",
+    "tailwind",
+    "css",
+    "design-tokens",
+    "accessibility",
+    "sanzo-wada",
+    "mcp"
+  ]
+}

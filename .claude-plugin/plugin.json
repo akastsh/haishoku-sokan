@@ -1,0 +1,26 @@
+{
+  "name": "haishoku-sokan",
+  "version": "1.0.0",
+  "description": "Colour palettes from Sanzō Wada's A Dictionary of Color Combinations (581 palettes), with light and dark interface colours derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
+  "author": {
+    "name": "Haishoku Sōkan",
+    "url": "https://www.haishokusokan.com"
+  },
+  "homepage": "https://www.haishokusokan.com",
+  "repository": "https://github.com/cmdux-sh/haishoku-sokan",
+  "license": "MIT",
+  "keywords": [
+    "colour",
+    "color",
+    "palette",
+    "design",
+    "theme",
+    "tailwind",
+    "css",
+    "design-tokens",
+    "accessibility",
+    "sanzo-wada",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://github.com/cmdux-sh/haishoku-sokan#privacy"
+}
