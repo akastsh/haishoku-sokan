@@ -89,7 +89,7 @@ The skill runs in your AI app and sends nothing by itself. When the AI uses the 
 - **MCP server.** No sign-in and no cookies. For each tool call the site records the tool, whether it succeeded (with the kind of error and the HTTP status when it didn't), how long it took, the client's name and version, the protocol version, the `X-Anthropic-Client` header, the first word of the user agent and, for `get_palette`, the palette's number and volume. It never records the rest of what was asked or the result.
 - **Pages and palette files.** When an AI agent that names itself in its user agent (such as Claude-User or ChatGPT-User) fetches a page or file, the site records the agent's name, its full user agent, the page's address, the request method, the referring site and the IP address the request came from.
 
-These records go to PostHog, for the site's own statistics.
+These records go to PostHog, for the site's own statistics. The full privacy policy, including the website's own analytics, is at https://www.haishokusokan.com/privacy, and the terms of use at https://www.haishokusokan.com/terms.
 
 ## Evals
 
