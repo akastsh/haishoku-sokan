@@ -93,30 +93,10 @@ The skill runs in your AI app and sends nothing by itself. When the AI uses the 
 
 These records go to PostHog, for the site's own statistics. The full privacy policy, including the website's own analytics, is at https://www.haishokusokan.com/privacy, and the terms of use at https://www.haishokusokan.com/terms.
 
-## Evals
-
-`evals/` holds cases for [`claude plugin eval`](https://code.claude.com/docs/en/plugin-evals): plain requests that never name Haishoku Sōkan, an apply case on a small Tailwind project, an attribution trap and a request the skill should ignore. `evals/check-answers.mjs` then checks each answer against the real palette data.
-
-```
-claude plugin eval . --mocks off --allow-tools "mcp__plugin_haishoku-sokan_haishoku-sokan__*" WebFetch Write Edit --scaffold --keep-temp --json evals/results/mcp.json
-node evals/check-answers.mjs evals/results/mcp.json
-```
-
-Without `--mocks off` and the MCP tools, the server isn't started and the skill works from the public JSON alone:
-
-```
-claude plugin eval . --allow-tools WebFetch Write Edit --scaffold --keep-temp --json evals/results/json.json
-node evals/check-answers.mjs evals/results/json.json
-```
-
-Each case also runs without the plugin, as a baseline.
-
 ## Maintaining
 
-- `node scripts/build-palette-lists.mjs` rewrites the skill's two palette lists (`references/palettes-volume-*.md`) from the site's indexes. Wada's colours don't change, so this is needed only if the site's data does.
-- `bash scripts/package-skill.sh` builds `dist/haishoku-sokan.zip` for Claude's skill upload, attached to each release.
-- The site serves the skill over MCP from a pinned copy; after changing the skill here, the site's repository pulls it again.
+This repository holds only what installs: the skill, the plugin manifests and the MCP Registry entry. The skill's evals and build scripts live with the site, beside the MCP server, and the site serves the skill over MCP from a pinned copy, so a change to the skill here is pulled there again.
 
 ## Licence
 
-The skill, manifests and evals are under the [MIT licence](LICENSE). The palette data keeps the credit and terms above.
+The skill and manifests are under the [MIT licence](LICENSE). The palette data keeps the credit and terms above.
