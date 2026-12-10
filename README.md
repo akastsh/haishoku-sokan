@@ -1,5 +1,7 @@
 # Haishoku Sōkan for AI agents
 
+[![mcptry](https://mcptry.com/badge/com.haishokusokan/haishoku-sokan)](https://mcptry.com/servers/com.haishokusokan/haishoku-sokan)
+
 Sanzō Wada's colour combinations, ready for your interface. Ask your AI for "a calm palette for my habit-tracker app" or "colours that go with our brand orange #e0732c", and it finds palettes from Wada's *A Dictionary of Color Combinations* (348 palettes) and its Vol. 2 (233 palettes), recommends three, and puts the one you choose into your project as CSS variables, a Tailwind CSS v4 theme or design tokens, with light and dark modes.
 
 This repository holds:
