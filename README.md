@@ -24,7 +24,7 @@ Or from a terminal: `claude plugin marketplace add akastsh/haishoku-sokan && cla
 
 ### Claude (web, desktop and mobile)
 
-1. Add the server: **Settings → Connectors → Add custom connector**, with the URL `https://www.haishokusokan.com/api/mcp`.
+1. Add the server: open [Haishoku Sōkan in Claude's directory](https://claude.ai/directory/haishoku-sokan) and choose **Connect**. Or add it yourself under **Settings → Connectors → Add custom connector**, with the URL `https://www.haishokusokan.com/api/mcp`.
 2. Add the skill: download `haishoku-sokan.zip` from the [latest release](https://github.com/akastsh/haishoku-sokan/releases/latest) and upload it in **Settings → Capabilities → Skills**.
 
 ### Codex and the ChatGPT desktop app
