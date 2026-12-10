@@ -43,7 +43,9 @@
         "brandColor": "#F99D1B",
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/logo.png",
-        "privacyPolicyURL": "https://github.com/akastsh/haishoku-sokan#privacy"
+        "supportURL": "https://github.com/akastsh/haishoku-sokan/issues",
+        "privacyPolicyURL": "https://www.haishokusokan.com/privacy",
+        "termsOfServiceURL": "https://www.haishokusokan.com/terms"
       }
     }
   }
