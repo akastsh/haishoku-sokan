@@ -49,7 +49,7 @@ Whenever the answer mentions the light and dark interface colours, say in the sa
 ## Apply
 
 1. **Find how the project defines colours.** Tailwind CSS v4 (`@import "tailwindcss"`, `@theme`) → `tailwind`. A design-token pipeline (`tokens.json`, Style Dictionary, Tokens Studio) → `tokens`. Other web projects → `css`. Native apps (SwiftUI, Android, Flutter) → `json`, translated to the platform's colour assets.
-2. **Get the palette in that format.** With the tools, call `get_palette` with the label and format (and `prefix` when the project namespaces its variables, such as `--hs-`). Without them, build the same output from the palette's JSON file as [references/apply.md](references/apply.md) shows.
+2. **Get the palette in that format.** With the tools, call `get_palette` with the label and format (and `prefix` when the project namespaces its variables: `prefix: "hs"` gives `--hs-background`). Without them, build the same output from the palette's JSON file as [references/apply.md](references/apply.md) shows.
 3. **Put it where the colours live**, keeping the export's header comment: it credits the Wada colours.
 4. **Map the project's roles to the palette's roles.** Background, surface, borders, text, muted text, primary and accent colours, and the text on each fill. Use the palette's roles rather than inventing colours, and keep both light and dark modes.
 5. **Report** the files changed and each role you mapped, in a short table.

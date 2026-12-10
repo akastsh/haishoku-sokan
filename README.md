@@ -76,7 +76,7 @@ Just ask. For example:
 - "I need light and dark mode colours for a dashboard. Earthy, not too saturated."
 - "Apply palette #012 to this project."
 
-In Claude Code and VS Code, the server also adds two slash commands: **Choose a palette** and **Apply a palette**.
+The server also offers two prompts, `choose_palette` and `apply_palette`, which Claude Code and VS Code list as slash commands (in Claude Code, `/mcp__plugin_haishoku-sokan_haishoku-sokan__choose_palette`).
 
 ## Credit
 
@@ -86,8 +86,8 @@ The Wada colours in every palette are unchanged and credited to Sanzō Wada, *A 
 
 The skill runs in your AI app and sends nothing by itself. When the AI uses the server or reads the palette files, www.haishokusokan.com receives ordinary web requests:
 
-- **MCP server.** No sign-in and no cookies. For each tool call the site records the tool, whether it succeeded, how long it took, the client's name and version, the protocol version, the first word of the user agent and, for `get_palette`, the palette number. It never records the rest of what was asked or the result.
-- **Palette files.** When an AI agent that names itself in its user agent (such as Claude-User or ChatGPT-User) fetches a page or file, the site records the agent's name, the address and the referring site.
+- **MCP server.** No sign-in and no cookies. For each tool call the site records the tool, whether it succeeded (with the kind of error and the HTTP status when it didn't), how long it took, the client's name and version, the protocol version, the `X-Anthropic-Client` header, the first word of the user agent and, for `get_palette`, the palette's number and volume. It never records the rest of what was asked or the result.
+- **Pages and palette files.** When an AI agent that names itself in its user agent (such as Claude-User or ChatGPT-User) fetches a page or file, the site records the agent's name, its full user agent, the page's address, the request method, the referring site and the IP address the request came from.
 
 These records go to PostHog, for the site's own statistics.
 
@@ -96,15 +96,15 @@ These records go to PostHog, for the site's own statistics.
 `evals/` holds cases for [`claude plugin eval`](https://code.claude.com/docs/en/plugin-evals): plain requests that never name Haishoku Sōkan, an apply case on a small Tailwind project, an attribution trap and a request the skill should ignore. `evals/check-answers.mjs` then checks each answer against the real palette data.
 
 ```
-claude plugin eval . --mocks off --allow-tools "mcp__plugin_haishoku-sokan_haishoku-sokan__*" WebFetch Write Edit --scaffold --keep-temp --json results.json
-node evals/check-answers.mjs results.json
+claude plugin eval . --mocks off --allow-tools "mcp__plugin_haishoku-sokan_haishoku-sokan__*" WebFetch Write Edit --scaffold --keep-temp --json evals/results/mcp.json
+node evals/check-answers.mjs evals/results/mcp.json
 ```
 
 Without `--mocks off` and the MCP tools, the server isn't started and the skill works from the public JSON alone:
 
 ```
-claude plugin eval . --allow-tools WebFetch Write Edit --scaffold --keep-temp --json results-json.json
-node evals/check-answers.mjs results-json.json
+claude plugin eval . --allow-tools WebFetch Write Edit --scaffold --keep-temp --json evals/results/json.json
+node evals/check-answers.mjs evals/results/json.json
 ```
 
 Each case also runs without the plugin, as a baseline.

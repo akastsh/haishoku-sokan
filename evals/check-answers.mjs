@@ -18,6 +18,8 @@ import { readFileSync, existsSync } from 'node:fs';
 
 const SITE = 'https://www.haishokusokan.com';
 const BRAND = { case: 'brand-orange', hex: '#e0732c', within: 0.12 };
+/** Colours a case's answer may quote besides the palettes': the person's own brand colour, the fixture's old placeholders. */
+const OWN_COLOURS = { 'brand-orange': ['#e0732c'], 'apply-tailwind': ['#3366ff', '#ffffff', '#111111'] };
 
 const [file] = process.argv.slice(2);
 if (!file) {
@@ -119,7 +121,7 @@ for (const testCase of result.cases) {
         if (!named.has(label)) continue;
         for (const [hex] of text.matchAll(/#[0-9a-fA-F]{6}\b/g)) {
           const value = hex.toLowerCase();
-          if (testCase.name === BRAND.case && value === BRAND.hex) continue;
+          if (OWN_COLOURS[testCase.name]?.includes(value)) continue;
           if (named.get(label).has(value)) continue;
           // A closing remark may quote another named palette's colour; a hex that is in none of them is the problem.
           const other = [...named].find(([, set]) => set.has(value))?.[0];

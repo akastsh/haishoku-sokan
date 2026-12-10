@@ -42,7 +42,8 @@
         ],
         "brandColor": "#F99D1B",
         "logo": "./assets/logo.png",
-        "composerIcon": "./assets/logo.png"
+        "composerIcon": "./assets/logo.png",
+        "privacyPolicyURL": "https://github.com/cmdux-sh/haishoku-sokan#privacy"
       }
     }
   }
