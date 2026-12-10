@@ -1,0 +1,21 @@
+{
+  "name": "haishoku-sokan",
+  "interface": {
+    "displayName": "Haishoku Sōkan"
+  },
+  "plugins": [
+    {
+      "name": "haishoku-sokan",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cmdux-sh/haishoku-sokan.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

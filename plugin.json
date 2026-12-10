@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "haishoku-sokan",
+  "version": "1.0.0",
+  "description": "Colour palettes from Sanzō Wada's A Dictionary of Color Combinations (581 palettes), with light and dark interface colours derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
+  "author": {
+    "name": "Haishoku Sōkan",
+    "url": "https://www.haishokusokan.com"
+  },
+  "homepage": "https://www.haishokusokan.com",
+  "repository": "https://github.com/cmdux-sh/haishoku-sokan",
+  "license": "MIT",
+  "keywords": [
+    "colour",
+    "color",
+    "palette",
+    "design",
+    "theme",
+    "tailwind",
+    "css",
+    "design-tokens",
+    "accessibility",
+    "sanzo-wada",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Haishoku Sōkan",
+        "shortDescription": "Wada's palettes for interfaces",
+        "longDescription": "Find, recommend and apply colour palettes from Sanzō Wada's A Dictionary of Color Combinations: 348 palettes from Volume 1 and 233 from Volume 2. Each palette keeps Wada's colours unchanged and adds light and dark interface colours derived by Haishoku Sōkan and checked for contrast, ready as CSS variables, a Tailwind CSS v4 theme or design tokens.",
+        "developerName": "Haishoku Sōkan",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://www.haishokusokan.com",
+        "defaultPrompt": [
+          "Suggest a calm, accessible palette for my habit-tracker app.",
+          "Find Wada palettes close to our brand colour #e0732c.",
+          "Apply palette #012 to this project as a Tailwind theme."
+        ],
+        "brandColor": "#F99D1B",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}
