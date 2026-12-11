@@ -46,6 +46,58 @@
         "supportURL": "https://github.com/akastsh/haishoku-sokan/issues",
         "privacyPolicyURL": "https://www.haishokusokan.com/privacy",
         "termsOfServiceURL": "https://www.haishokusokan.com/terms"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Recommend palettes for a product and mood",
+              "prompt": "Suggest a calm, accessible palette for my habit-tracker app.",
+              "tools_triggered": "find_palettes, get_palette",
+              "expected_behavior": "Searches with muted or cool filters and text_pair, then recommends about three real palettes by label (such as #202 or II-044), each with its Wada colours by name and hex, why it fits, and a Wada colour pair that passes WCAG 4.5:1. Interface colours, if shown, are described as derived by Haishoku Sōkan, not as Wada's."
+            },
+            {
+              "description": "Match a brand colour",
+              "prompt": "Find palettes that go with our brand orange #e0732c.",
+              "tools_triggered": "find_palettes",
+              "expected_behavior": "Calls find_palettes with near #e0732c and lists palettes whose nearest Wada colour is close to it, such as II-199, II-118 or II-156 with English Red #d96629, with links to their pages."
+            },
+            {
+              "description": "Export a palette as a Tailwind theme",
+              "prompt": "Give me palette II-037 as a Tailwind CSS v4 theme.",
+              "tools_triggered": "get_palette",
+              "expected_behavior": "Calls get_palette with label II-037 and format tailwind, and returns an @theme block with light and dark interface colours and a header crediting the Wada colours to Sanzō Wada and the derived colours to Haishoku Sōkan."
+            },
+            {
+              "description": "Find palettes containing a named Wada colour, with a misspelling",
+              "prompt": "Which of Wada's palettes use Cerulean Blue?",
+              "tools_triggered": "find_palettes",
+              "expected_behavior": "Reads Cerulean Blue as Wada's Cerulian Blue #0093a5 and lists palettes that contain it (19 across both volumes, such as II-139, II-147 and II-165)."
+            },
+            {
+              "description": "Browse by size and volume, or find similar palettes",
+              "prompt": "Show me five-colour palettes from Volume 2, then ones that look like #288.",
+              "tools_triggered": "list_palettes, find_palettes",
+              "expected_behavior": "Lists Volume 2 palettes with exactly five Wada colours (56 in all, starting II-001, II-003, II-007), then calls find_palettes with similar_to #288 and lists the closest palettes, such as #337, II-125 and #026."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What's the weather in Toronto tomorrow?"
+            },
+            {
+              "description": "General coding task with no colour choice",
+              "prompt": "Write a Python function that reverses a string."
+            },
+            {
+              "description": "CSS bug that isn't about choosing colours",
+              "prompt": "My navbar overlaps the page content on mobile. How do I fix the CSS?"
+            }
+          ]
+        },
+        "demo_recording_url": "https://www.haishokusokan.com/review/chatgpt-demo.mp4",
+        "commerce": false
       }
     }
   }
