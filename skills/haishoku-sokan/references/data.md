@@ -13,7 +13,7 @@ Drop the leading zeros in addresses. `#012` and `II-012` are different palettes.
 
 ## Indexes: `/palettes.json` and `/palettes/v2.json`
 
-About 120 KB and 105 KB, one palette per line: more than many fetch tools return whole. `palettes-volume-1.md` and `palettes-volume-2.md`, beside this file, list the same palettes and Wada colours in about 27 KB each.
+About 120 KB and 105 KB, one palette per line: more than many fetch tools return whole. `palettes-volume-1.md` and `palettes-volume-2.md`, beside this file, list the same palettes and Wada colors in about 27 KB each.
 
 ```json
 {
@@ -34,16 +34,16 @@ About 120 KB and 105 KB, one palette per line: more than many fetch tools return
 }
 ```
 
-`wadaColors` are in Wada's order, the first the most prominent. The indexes also carry `source`, `license` and `notes`, which say how the colours are credited.
+`wadaColors` are in Wada's order, the first the most prominent. The indexes also carry `source`, `license` and `notes`, which say how the colors are credited.
 
 ## One palette: `/palettes/N.json` and `/palettes/v2/N.json`
 
 - `label`, `number`, `size`, `url`, and `volume: 2` in Volume 2.
-- `wadaColors`: each Wada colour's `id`, `name`, `hex` and the book's `cmyk`. Unchanged, Sanzō Wada's.
+- `wadaColors`: each Wada color's `id`, `name`, `hex` and the book's `cmyk`. Unchanged, Sanzō Wada's.
 - `interfaceColors.light` and `interfaceColors.dark`, derived by Haishoku Sōkan:
   - `neutral`: `background`, `surface`, `border`, `borderStrong`, `text`, `textMuted`.
-  - `colors`: one entry per Wada colour, by `color` id: `fill` (the Wada colour itself), `onFill` (text on that fill), `ui` (borders, icons and controls, at least 3:1), `text` (text in that hue, at least 4.5:1 on background, surface and subtle) and `subtle` (a tint for quiet backgrounds).
-- `pairs`: the contrast of each pair of Wada colours as printed, with `wcag`, `apca` and `level`: `text` (at least 4.5:1), `ui` (at least 3:1) or `decorative`.
+  - `colors`: one entry per Wada color, by `color` id: `fill` (the Wada color itself), `onFill` (text on that fill), `ui` (borders, icons and controls, at least 3:1), `text` (text in that hue, at least 4.5:1 on background, surface and subtle) and `subtle` (a tint for quiet backgrounds).
+- `pairs`: the contrast of each pair of Wada colors as printed, with `wcag`, `apca` and `level`: `text` (at least 4.5:1), `ui` (at least 3:1) or `decorative`.
 - `targets`: the standard used, WCAG 2.2 AA.
 
 ```json
@@ -59,4 +59,4 @@ About 120 KB and 105 KB, one palette per line: more than many fetch tools return
 
 ## Reading a palette by eye
 
-To match a request without the search tool, judge each candidate's Wada colours: hue (red, orange, yellow, green, teal, blue, purple, pink, brown, grey), lightness and saturation. "Calm" usually means muted or light colours, "bold" vivid ones, "earthy" browns, olives and ochres. For a brand colour, prefer palettes with a Wada colour close to it in hue and lightness. These readings are yours, not Wada's.
+To match a request without the search tool, judge each candidate's Wada colors: hue (red, orange, yellow, green, teal, blue, purple, pink, brown, gray), lightness and saturation. "Calm" usually means muted or light colors, "bold" vivid ones, "earthy" browns, olives and ochres. For a brand color, prefer palettes with a Wada color close to it in hue and lightness. These readings are yours, not Wada's.

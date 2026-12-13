@@ -1,8 +1,8 @@
 # Volume 1 palettes
 
-Every palette in Volume 1 (348), from Sanzō Wada's *A Dictionary of Color Combinations*: its label, then its Wada colours by name and hex, in Wada's order. The colours are Wada's, unchanged; this list has none of the derived interface colours. Generated from https://www.haishokusokan.com/palettes.json by `scripts/build-palette-lists.mjs`.
+Every palette in Volume 1 (348), from Sanzō Wada's *A Dictionary of Color Combinations*: its label, then its Wada colors by name and hex, in Wada's order. The colors are Wada's, unchanged; this list has none of the derived interface colors. Generated from https://www.haishokusokan.com/palettes.json by `scripts/build-palette-lists.mjs`.
 
-Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, with the interface colours Haishoku Sōkan derives and the contrast pairs, is `https://www.haishokusokan.com/palettes/N.json`, where N is the number without leading zeros (#001 → `https://www.haishokusokan.com/palettes/1.json`).
+Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, with the interface colors Haishoku Sōkan derives and the contrast pairs, is `https://www.haishokusokan.com/palettes/N.json`, where N is the number without leading zeros (#001 → `https://www.haishokusokan.com/palettes/1.json`).
 
 #001: English Red #d96629 · Cerulian Blue #0093a5
 #002: Yellow Orange #f99d1b · Dark Tyrian Blue #12354e
@@ -98,7 +98,7 @@ Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, 
 #092: Coral Red #f58e84 · Benzol Green #00978d
 #093: Citrine #b09f36 · Light Glaucous Blue #a5c8d1
 #094: Ivory Buff #ebd3a2 · Dusky Green #004f46
-#095: Hay's Russet #793327 · Dull Violet Black #1e0e3f
+#095: Hay's Russet #793327 · Dull Violet Black #0d1c43
 #096: Yellow Ocher #e2b540 · Olive #837e31
 #097: Corinthian Pink #f8b6ba · Etruscan Red #c55347
 #098: Madder Brown #762c19 · Violet Blue #40456a
@@ -109,7 +109,7 @@ Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, 
 #103: Cinnamon Rufous #c27544 · Dusky Madder Violet #4e1d4c
 #104: Carmine Red #a62c37 · Sulpher Yellow #f5ecc2
 #105: Cameo Pink #e0b3b6 · Chromium Green #719470
-#106: Antwarp Blue #007190 · Dull Violet Black #1e0e3f
+#106: Antwarp Blue #007190 · Dull Violet Black #0d1c43
 #107: Apricot Yellow #ffdd00 · Light Grayish Olive #848061
 #108: Eosine Pink #f37f94 · Brick Red #a84222
 #109: Pale Lemon Yellow #ffefae · Blackish Olive #42533e
@@ -148,7 +148,7 @@ Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, 
 #142: Hydrangea Red #a94151 · Sulphine Yellow #c19f2c · Salvia Blue #97acc8
 #143: Blue #006eb8 · Lilac #b984af · Warm Gray #a1a39a
 #144: Rosolanc Purple #b73f74 · Orange #f37420 · Black #111314
-#145: Brown #7c4226 · Citron Yellow #b2b73e · Dull Violet Black #1e0e3f
+#145: Brown #7c4226 · Citron Yellow #b2b73e · Dull Violet Black #0d1c43
 #146: Khaki #bc892b · Deep Grayish Olive #635a3a · Diamine Green #1a7444
 #147: Spinel Red #f27291 · Vandyke Red #82241f · Turquoise Green #b5decc
 #148: Olive Ocher #d6b43e · Orange Yellow #fcb315 · Cerulian Blue #0093a5
@@ -268,7 +268,7 @@ Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, 
 #262: Eugenia Red | B #da525d · Ivory Buff #ebd3a2 · Citrine #b09f36 · Cossack Green #437742
 #263: Burnt Sienna #ae5224 · Pinkish Cinnamon #eeb480 · Turquoise Green #b5decc · Slate Color #34454c
 #264: Corinthian Pink #f8b6ba · Red Orange #dd4027 · Dark Greenish Glaucous #b7c2a9 · Cerulian Blue #0093a5
-#265: Old Rose #d46d7a · Apricot Yellow #ffdd00 · Olive Yellow #a6a159 · Dull Violet Black #1e0e3f
+#265: Old Rose #d46d7a · Apricot Yellow #ffdd00 · Olive Yellow #a6a159 · Dull Violet Black #0d1c43
 #266: Spectrum Red #e31f26 · Ivory Buff #ebd3a2 · Rainette Green #8fa071 · Benzol Green #00978d
 #267: Cream Yellow #fdbf68 · Yellow Orange #f99d1b · Benzol Green #00978d · Blue #006eb8
 #268: Light Brown Drab #b59392 · Raw Sienna #bb7125 · Deep Slate Olive #253122 · Nile Blue #bce4e5
@@ -280,7 +280,7 @@ Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, 
 #274: Peach Red #f15a30 · Dark Citrine #8b835b · Olympic Blue #5a82b3 · Light Mauve #9a72aa
 #275: Etruscan Red #c55347 · Ecru #c2ae93 · Madder Brown #762c19 · Taupe Brown #7a4456
 #276: Eosine Pink #f37f94 · Seashell Pink #fdd4bd · Yellow Green #afd472 · Black #111314
-#277: Spinel Red #f27291 · Rosolanc Purple #b73f74 · Olive #837e31 · Dull Violet Black #1e0e3f
+#277: Spinel Red #f27291 · Rosolanc Purple #b73f74 · Olive #837e31 · Dull Violet Black #0d1c43
 #278: Cream Yellow #fdbf68 · Olive Ocher #d6b43e · Cossack Green #437742 · Dusky Green #004f46
 #279: Raw Sienna #bb7125 · Vinaceous Cinnamon #eea78c · Ecru #c2ae93 · Dark Tyrian Blue #12354e
 #280: Eugenia Red | B #da525d · Lincoln Green #555832 · Laelia Pink #ca92a8 · Taupe Brown #7a4456
@@ -292,13 +292,13 @@ Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, 
 #286: Burnt Sienna #ae5224 · Orange Yellow #fcb315 · Peacock Blue #00939b · Violet Blue #40456a
 #287: Eosine Pink #f37f94 · Pyrite Yellow #cab356 · Pale King's Blue #a7d4e4 · Calamine BLue #78cdd0
 #288: Yellow Orange #f99d1b · Sepia #644b1e · Taupe Brown #7a4456 · Black #111314
-#289: Lemon Yellow #f8ed43 · Light Green Yellow #c7d14f · Violet Blue #40456a · Dull Violet Black #1e0e3f
+#289: Lemon Yellow #f8ed43 · Light Green Yellow #c7d14f · Violet Blue #40456a · Dull Violet Black #0d1c43
 #290: Vistoris Lake #6d4145 · Pale Lemon Yellow #ffefae · Lincoln Green #555832 · Cobalt Green #96d1aa
 #291: Light Green Yellow #c7d14f · Sea Green #00b49b · Cobalt Green #96d1aa · Calamine BLue #78cdd0
 #292: Pale Lemon Yellow #ffefae · Pinkish Cinnamon #eeb480 · Isabella Color #c5a56e · Ecru #c2ae93
 #293: Raw Sienna #bb7125 · Turquoise Green #b5decc · Artemesia Green #709390 · Green #489b6e
 #294: Sulpher Yellow #f5ecc2 · Cream Yellow #fdbf68 · Cossack Green #437742 · Salvia Blue #97acc8
-#295: Cream Yellow #fdbf68 · Yellow #fff200 · Blue #006eb8 · Dull Violet Black #1e0e3f
+#295: Cream Yellow #fdbf68 · Yellow #fff200 · Blue #006eb8 · Dull Violet Black #0d1c43
 #296: Sulpher Yellow #f5ecc2 · Ochraceous Salmon #d8a37b · Pale Raw Umber #71502f · Slate Color #34454c
 #297: Burnt Sienna #ae5224 · Yellow Orange #f99d1b · Olive Green #6b7140 · Violet Blue #40456a
 #298: Raw Sienna #bb7125 · Lemon Yellow #f8ed43 · Peach Red #f15a30 · Black #111314
@@ -334,7 +334,7 @@ Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, 
 #328: Brick Red #a84222 · Apricot Orange #f68c50 · Vandyke Brown #4b3317 · Light Porcelain Green #00908a
 #329: Cream Yellow #fdbf68 · Grayish Lavender - B #c0a9b3 · Cotinga Purple #501345 · Slate Color #34454c
 #330: Olive Buff #c1c494 · Nile Blue #bce4e5 · Salvia Blue #97acc8 · Green Blue #099197
-#331: Indian Lake #c53c69 · Dull Violet Black #1e0e3f · Light Mauve #9a72aa · Violet #4f4086
+#331: Indian Lake #c53c69 · Dull Violet Black #0d1c43 · Light Mauve #9a72aa · Violet #4f4086
 #332: Coral Red #f58e84 · Scarlet #cb2f43 · Deep Slate Olive #253122 · Dusky Green #004f46
 #333: Burnt Sienna #ae5224 · Lemon Yellow #f8ed43 · Cobalt Green #96d1aa · Blue #006eb8
 #334: Seashell Pink #fdd4bd · Olive #837e31 · Yellow Green #afd472 · Antwarp Blue #007190
