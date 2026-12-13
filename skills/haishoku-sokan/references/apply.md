@@ -4,11 +4,11 @@ With the Haishoku Sōkan tools, `get_palette` returns the finished export: use i
 
 ## Names
 
-Each Wada colour's `id` names its variables: `isabella-color`, `green-blue`. The neutral roles are `background`, `surface`, `border`, `border-strong`, `text`, `text-muted`. Each colour has `<id>` (the fill), `<id>-on`, `<id>-ui`, `<id>-text` and `<id>-subtle`. If the project namespaces its variables, add its prefix (`--hs-background`).
+Each Wada color's `id` names its variables: `isabella-color`, `green-blue`. The neutral roles are `background`, `surface`, `border`, `border-strong`, `text`, `text-muted`. Each color has `<id>` (the fill), `<id>-on`, `<id>-ui`, `<id>-text` and `<id>-subtle`. If the project namespaces its variables, add its prefix (`--hs-background`).
 
 ## Header
 
-Start every file with this comment. It credits the Wada colours and marks everything else as derived:
+Start every file with this comment. It credits the Wada colors and marks everything else as derived:
 
 ```css
 /*
@@ -82,13 +82,13 @@ Put it in the stylesheet that has `@import "tailwindcss"`. Tailwind v3 projects 
 
 ## Design tokens (W3C format)
 
-Group the Wada colours, the light roles and the dark roles, with `$type: "color"`. Give each Wada colour a `$description` that credits Wada, and each derived role one that says it is derived by Haishoku Sōkan and is not a Wada colour.
+Group the Wada colors, the light roles and the dark roles, with `$type: "color"`. Give each Wada color a `$description` that credits Wada, and each derived role one that says it is derived by Haishoku Sōkan and is not a Wada color.
 
 ## Native apps
 
-- **SwiftUI:** one colour set per role in the asset catalogue, with Any and Dark appearances from `light` and `dark`.
-- **Android (Compose or XML):** `values/colors.xml` and `values-night/colors.xml`, or the light and dark colour schemes.
-- **Flutter:** two `ColorScheme`s, or a `ThemeExtension` for the per-colour variants.
+- **SwiftUI:** one color set per role in the asset catalog, with Any and Dark appearances from `light` and `dark`.
+- **Android (Compose or XML):** `values/colors.xml` and `values-night/colors.xml`, or the light and dark color schemes.
+- **Flutter:** two `ColorScheme`s, or a `ThemeExtension` for the per-color variants.
 
 Keep the role names, and put the header's credit in a comment beside them.
 
@@ -102,9 +102,9 @@ Match what the project already has before adding anything:
 | cards, panels, inputs | `surface` |
 | dividers, input borders | `border`; strong outlines `border-strong` |
 | body text | `text`; secondary `text-muted` |
-| primary button | the first Wada colour's fill, its label in `-on` |
-| links, coloured text | `-text` of the chosen colour |
+| primary button | the first Wada color's fill, its label in `-on` |
+| links, colored text | `-text` of the chosen color |
 | focus rings, icons, chart strokes | `-ui` |
 | badges, highlighted rows | `-subtle` background with `text` or `-text` |
 
-The first Wada colour is the palette's most prominent; the order is Wada's. Use the others for accents and states. Don't invent colours the palette lacks. If the project needs a red for errors and the palette has none, keep the project's existing error colour and say so.
+The first Wada color is the palette's most prominent; the order is Wada's. Use the others for accents and states. Don't invent colors the palette lacks. If the project needs a red for errors and the palette has none, keep the project's existing error color and say so.

@@ -2,7 +2,7 @@
 
 [![mcptry](https://mcptry.com/badge/com.haishokusokan/haishoku-sokan)](https://mcptry.com/servers/com.haishokusokan/haishoku-sokan)
 
-Sanzō Wada's colour combinations, ready for your interface. Ask your AI for "a calm palette for my habit-tracker app" or "colours that go with our brand orange #e0732c", and it finds palettes from Wada's *A Dictionary of Color Combinations* (348 palettes) and its Vol. 2 (233 palettes), recommends three, and puts the one you choose into your project as CSS variables, a Tailwind CSS v4 theme or design tokens, with light and dark modes.
+Sanzō Wada's color combinations, ready for your interface. Ask your AI for "a calm palette for my habit-tracker app" or "colors that go with our brand orange #e0732c", and it finds palettes from Wada's *A Dictionary of Color Combinations* (348 palettes) and its Vol. 2 (233 palettes), recommends three, and puts the one you choose into your project as CSS variables, a Tailwind CSS v4 theme or design tokens, with light and dark modes.
 
 This repository holds:
 
@@ -74,15 +74,15 @@ And add the MCP server in your app's settings: `https://www.haishokusokan.com/ap
 Just ask. For example:
 
 - "Suggest a calm, accessible palette for my habit-tracker app."
-- "Find palettes that work with our brand colour #e0732c."
-- "I need light and dark mode colours for a dashboard. Earthy, not too saturated."
+- "Find palettes that work with our brand color #e0732c."
+- "I need light and dark mode colors for a dashboard. Earthy, not too saturated."
 - "Apply palette #012 to this project."
 
 The server also offers two prompts, `choose_palette` and `apply_palette`, which Claude Code and VS Code list as slash commands (in Claude Code, `/mcp__plugin_haishoku-sokan_haishoku-sokan__choose_palette`).
 
 ## Credit
 
-The Wada colours in every palette are unchanged and credited to Sanzō Wada, *A Dictionary of Color Combinations*, and *A Dictionary of Color Combinations Vol. 2* for `II-` palettes. The interface colours, tints, contrast checks and readings are derived by Haishoku Sōkan from each palette's own colours; they are not Wada's. Derived values are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Wada colour data comes from the [`dictionary-of-colour-combinations`](https://github.com/mattdesl/dictionary-of-colour-combinations) package (compiled by Dain M. Blodorn Kim, corrected by Matt DesLauriers) and the [`sanzo-color`](https://github.com/wassilyevich/sanzo-color) package (compiled by wassilyevich), both under the MIT licence.
+The Wada colors in every palette are unchanged and credited to Sanzō Wada, *A Dictionary of Color Combinations*, and *A Dictionary of Color Combinations Vol. 2* for `II-` palettes. The interface colors, tints, contrast checks and readings are derived by Haishoku Sōkan from each palette's own colors; they are not Wada's. Derived values are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Wada color data comes from the [`dictionary-of-colour-combinations`](https://github.com/mattdesl/dictionary-of-colour-combinations) package (compiled by Dain M. Blodorn Kim, corrected by Matt DesLauriers) and the [`sanzo-color`](https://github.com/wassilyevich/sanzo-color) package (compiled by wassilyevich), both under the MIT license.
 
 ## Privacy
 
@@ -97,6 +97,6 @@ These records go to PostHog, for the site's own statistics. The full privacy pol
 
 This repository holds only what installs: the skill, the plugin manifests and the MCP Registry entry. The skill's evals and build scripts live with the site, beside the MCP server, and the site serves the skill over MCP from a pinned copy, so a change to the skill here is pulled there again.
 
-## Licence
+## License
 
-The skill and manifests are under the [MIT licence](LICENSE). The palette data keeps the credit and terms above.
+The skill and manifests are under the [MIT license](LICENSE). The palette data keeps the credit and terms above.
