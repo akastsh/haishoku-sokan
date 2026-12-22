@@ -76,13 +76,13 @@ Just ask. For example:
 - "Suggest a calm, accessible palette for my habit-tracker app."
 - "Find palettes that work with our brand color #e0732c."
 - "I need light and dark mode colors for a dashboard. Earthy, not too saturated."
-- "Apply palette #012 to this project."
+- "Apply palette I-012 to this project."
 
 The server also offers two prompts, `choose_palette` and `apply_palette`, which Claude Code and VS Code list as slash commands (in Claude Code, `/mcp__plugin_haishoku-sokan_haishoku-sokan__choose_palette`).
 
 ## Credit
 
-The Wada colors in every palette are unchanged and credited to Sanzō Wada, *A Dictionary of Color Combinations*, and *A Dictionary of Color Combinations Vol. 2* for `II-` palettes. The interface colors, tints, contrast checks and readings are derived by Haishoku Sōkan from each palette's own colors; they are not Wada's. Derived values are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Wada color data comes from the [`dictionary-of-colour-combinations`](https://github.com/mattdesl/dictionary-of-colour-combinations) package (compiled by Dain M. Blodorn Kim, corrected by Matt DesLauriers) and the [`sanzo-color`](https://github.com/wassilyevich/sanzo-color) package (compiled by wassilyevich), both under the MIT license.
+The Wada colors in every palette are unchanged and credited to Sanzō Wada, color combinations from 1933, and numbered as in *A Dictionary of Color Combinations* and its Vol. 2 (`II-` palettes). The interface colors, tints, contrast checks and readings are derived by Haishoku Sōkan from each palette's own colors; they are not Wada's. Derived values are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Wada color data comes from the [`dictionary-of-colour-combinations`](https://github.com/mattdesl/dictionary-of-colour-combinations) package (compiled by Dain M. Blodorn Kim, corrected by Matt DesLauriers) and the [`sanzo-color`](https://github.com/wassilyevich/sanzo-color) package (compiled by wassilyevich), both under the MIT license.
 
 ## Privacy
 

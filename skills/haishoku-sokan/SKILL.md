@@ -1,6 +1,6 @@
 ---
 name: haishoku-sokan
-description: Choose and apply color palettes for apps, websites and designs from Sanzō Wada's A Dictionary of Color Combinations (581 palettes), with light and dark interface colors derived by Haishoku Sōkan. Use when someone asks for a color palette, color scheme, theme colors, brand or accent colors, or light and dark mode colors for an interface, or names a Haishoku Sōkan or Wada palette (#012, II-037) to add to a project as CSS variables, a Tailwind CSS v4 theme or design tokens.
+description: Choose and apply color palettes for apps, websites and designs from Sanzō Wada's A Dictionary of Color Combinations (581 palettes), with light and dark interface colors derived by Haishoku Sōkan. Use when someone asks for a color palette, color scheme, theme colors, brand or accent colors, or light and dark mode colors for an interface, or names a Haishoku Sōkan or Wada palette (I-012, II-037) to add to a project as CSS variables, a Tailwind CSS v4 theme or design tokens.
 license: MIT
 compatibility: Works best with the Haishoku Sōkan MCP server (https://www.haishokusokan.com/api/mcp). Without it, needs web access to www.haishokusokan.com.
 metadata:
@@ -10,7 +10,7 @@ metadata:
 
 # Haishoku Sōkan palettes
 
-Haishoku Sōkan turns the color combinations in Sanzō Wada's *A Dictionary of Color Combinations* into interface palettes: 348 palettes from Volume 1 (`#001` to `#348`) and 233 from Volume 2 (`II-001` to `II-233`). Each palette has Wada's colors, unchanged, plus light and dark interface colors that Haishoku Sōkan derives from that palette alone: background, surface, borders, text, and for each Wada color an `on` (text on the fill), `ui`, `text` and `subtle` variant, all checked for contrast.
+Haishoku Sōkan turns Sanzō Wada's color combinations from 1933 into interface palettes, numbered as in *A Dictionary of Color Combinations*: 348 palettes from Volume 1 (`I-001` to `I-348`) and 233 from Volume 2 (`II-001` to `II-233`). Each palette has Wada's colors, unchanged, plus light and dark interface colors that Haishoku Sōkan derives from that palette alone: background, surface, borders, text, and for each Wada color an `on` (text on the fill), `ui`, `text` and `subtle` variant, all checked for contrast.
 
 Use this skill to find palettes that fit what someone is making, recommend a few, and put the chosen one into their project.
 
@@ -19,7 +19,7 @@ Use this skill to find palettes that fit what someone is making, recommend a few
 **When the Haishoku Sōkan tools are available** (`find_palettes`, `get_palette`, `list_palettes`, `list_colours`), use them. Turn the request into `find_palettes` filters:
 
 - a brand or reference color → `near` (hex)
-- "like #012" or "something like this palette" → `similar_to`
+- "like I-012" or "something like this palette" → `similar_to`
 - a mood → `tone` (`light`, `dark`, `muted`, `vivid`) and `temperature` (`warm`, `cool`, `mixed`)
 - color families → `hues` (up to three of `red`, `orange`, `yellow`, `green`, `teal`, `blue`, `purple`, `pink`, `brown`, `neutral`)
 - readable text in the palette's own colors → `text_pair: true`
@@ -30,8 +30,8 @@ If nothing matches, drop the least important filter and search again.
 
 **Without the tools**, shortlist from the complete lists in this skill, then read each candidate's JSON from the site (no sign-in, open to any client):
 
-- [references/palettes-volume-1.md](references/palettes-volume-1.md) (`#001` to `#348`) and [references/palettes-volume-2.md](references/palettes-volume-2.md) (`II-001` to `II-233`): every palette on one line, with its Wada colors by name and hex. Read both in full before choosing; they are the whole collection.
-- `https://www.haishokusokan.com/palettes/12.json` (palette `#012`) and `https://www.haishokusokan.com/palettes/v2/37.json` (palette `II-037`): one palette with its interface colors and contrast pairs.
+- [references/palettes-volume-1.md](references/palettes-volume-1.md) (`I-001` to `I-348`) and [references/palettes-volume-2.md](references/palettes-volume-2.md) (`II-001` to `II-233`): every palette on one line, with its Wada colors by name and hex. Read both in full before choosing; they are the whole collection.
+- `https://www.haishokusokan.com/palettes/12.json` (palette `I-012`) and `https://www.haishokusokan.com/palettes/v2/37.json` (palette `II-037`): one palette with its interface colors and contrast pairs.
 
 Choose by reading the hex values against what was asked, then read each candidate's own file before recommending it. The site's indexes (`/palettes.json`, `/palettes/v2.json`) hold the same palettes but are over 100 KB, more than many fetch tools return whole. [references/data.md](references/data.md) describes the files. If the person will pick palettes often, mention once that connecting the server (`https://www.haishokusokan.com/api/mcp`) gives better search; don't wait for it.
 
@@ -39,7 +39,7 @@ Choose by reading the hex values against what was asked, then read each candidat
 
 Recommend three palettes unless asked for a different number. For each give:
 
-- the label (`#012`, `II-037`) and its page (`https://www.haishokusokan.com/palettes/12`, `https://www.haishokusokan.com/palettes/v2/37`)
+- the label (`I-012`, `II-037`) and its page (`https://www.haishokusokan.com/palettes/12`, `https://www.haishokusokan.com/palettes/v2/37`)
 - its Wada colors by name and hex
 - one sentence on why it fits
 - its strongest text pair, or that it has none, so text uses the derived text colors
@@ -57,7 +57,7 @@ Whenever the answer mentions the light and dark interface colors, say in the sam
 ## Rules
 
 - **One palette at a time.** Everything shown or applied comes from that palette's own colors. Never mix palettes or add colors from elsewhere.
-- **Credit Wada for his colors only.** Wada's colors are unchanged and credited to Sanzō Wada, *A Dictionary of Color Combinations* (and its Vol. 2 for `II-` palettes). Every interface color, tint, step, hue family, tone and temperature is derived by Haishoku Sōkan and is never Wada's.
+- **Credit Wada for his colors only.** Wada's colors are unchanged and credited to Sanzō Wada, color combinations from 1933. Every interface color, tint, step, hue family, tone and temperature is derived by Haishoku Sōkan and is never Wada's.
 - **Exact values only.** Quote every hex exactly as that palette's data gives it, attached to that palette. Never round, average or invent a value, and never describe one value as shared by several palettes.
 - **Text must pass contrast.** Put text on a fill in its `on` color, colored text in the `text` variant, and borders and icons in the `ui` variant. Pairs of Wada colors as printed often don't pass; use one for text only when its pair says `level: "text"`.
-- **Labels are per volume.** `#012` and `II-012` are different palettes.
+- **Labels are per volume.** `I-012` and `II-012` are different palettes. Older `#012` labels still work and mean `I-012`.

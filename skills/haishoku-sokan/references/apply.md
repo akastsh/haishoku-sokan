@@ -1,6 +1,6 @@
 # Applying a palette
 
-With the Haishoku Sōkan tools, `get_palette` returns the finished export: use it as is. Without them, build the same shape from the palette's JSON file (`interfaceColors`). The examples use palette `#012` (Isabella Color, Green Blue).
+With the Haishoku Sōkan tools, `get_palette` returns the finished export: use it as is. Without them, build the same shape from the palette's JSON file (`interfaceColors`). The examples use palette `I-012` (Isabella Color, Green Blue).
 
 ## Names
 
@@ -12,15 +12,13 @@ Start every file with this comment. It credits the Wada colors and marks everyth
 
 ```css
 /*
- * Haishoku Sōkan palette #012
+ * Haishoku Sōkan palette I-012
  * Wada colors (Isabella Color, Green Blue) are unchanged,
- * from Sanzō Wada, A Dictionary of Color Combinations.
+ * from Sanzō Wada, color combinations from 1933.
  * Every value except the Wada colors is derived by Haishoku Sōkan from this
  * palette and is not a Wada color. Derived values: CC0 1.0, no credit required.
  */
 ```
-
-For a Volume 2 palette, write "A Dictionary of Color Combinations Vol. 2".
 
 ## CSS custom properties
 
