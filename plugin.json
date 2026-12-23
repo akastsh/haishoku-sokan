@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "haishoku-sokan",
   "version": "1.0.0",
-  "description": "Colour palettes from Sanzō Wada's A Dictionary of Color Combinations (581 palettes), with light and dark interface colours derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
+  "description": "Color palettes from Sanzō Wada, color combinations from 1933 (581 palettes), with light and dark interface colors derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
   "author": {
     "name": "Haishoku Sōkan",
     "url": "https://www.haishokusokan.com"
@@ -41,8 +41,6 @@
           "Apply palette #012 to this project as a Tailwind theme."
         ],
         "brandColor": "#F99D1B",
-        "logo": "./assets/logo.png",
-        "composerIcon": "./assets/logo.png",
         "supportURL": "https://github.com/akastsh/haishoku-sokan/issues",
         "privacyPolicyURL": "https://www.haishokusokan.com/privacy",
         "termsOfServiceURL": "https://www.haishokusokan.com/terms"
