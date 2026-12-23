@@ -9,10 +9,6 @@
     "url": "https://github.com/akastsh/haishoku-sokan",
     "source": "github"
   },
-  "icons": [
-    { "src": "https://www.haishokusokan.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] },
-    { "src": "https://www.haishokusokan.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
-  ],
   "remotes": [
     {
       "type": "streamable-http",
