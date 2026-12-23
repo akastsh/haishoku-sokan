@@ -56,7 +56,7 @@ Whenever the answer mentions the light and dark interface colors, say in the sam
 
 ## Paper
 
-For a design in [Paper](https://paper.design), call `get_palette` with `format: "tokens"` for the palette's colors and `get_ui_kit` for the UI kit drawn with them, and write those into the file with Paper's own tools. If the person wants the Haishoku Sōkan component itself, point them to its page, https://github.com/akastsh/haishoku-sokan/tree/paper/paper, which says how to install it.
+For a design in [Paper](https://paper.design), call `get_palette` with `format: "tokens"` for the palette's colors and `get_ui_kit` for the UI kit drawn with them, and write those into the file with Paper's own tools. If the person wants the Haishoku Sōkan component itself, point them to https://www.haishokusokan.com/agents#paper.
 
 ## Rules
 
