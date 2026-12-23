@@ -1,6 +1,6 @@
 # Volume 2 palettes
 
-Every palette in Volume 2 (233), from Sanzō Wada's *A Dictionary of Color Combinations Vol. 2*: its label, then its Wada colors by name and hex, in Wada's order. The colors are Wada's, unchanged; this list has none of the derived interface colors. Generated from https://www.haishokusokan.com/palettes/v2.json by `scripts/build-palette-lists.mjs`.
+Every palette in Volume 2 (233), by Sanzō Wada, color combinations from 1933, numbered as in *A Dictionary of Color Combinations Vol. 2*: its label, then its Wada colors by name and hex, in Wada's order. The colors are Wada's, unchanged; this list has none of the derived interface colors. Generated from https://www.haishokusokan.com/palettes/v2.json by `scripts/build-palette-lists.mjs`.
 
 Each palette's page is `https://www.haishokusokan.com/palettes/v2/N` and its JSON, with the interface colors Haishoku Sōkan derives and the contrast pairs, is `https://www.haishokusokan.com/palettes/v2/N.json`, where N is the number without leading zeros (II-001 → `https://www.haishokusokan.com/palettes/v2/1.json`).
 

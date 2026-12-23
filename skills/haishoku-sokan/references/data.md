@@ -6,10 +6,10 @@ Every file is public JSON, served with `Access-Control-Allow-Origin: *`. Links i
 
 | Label | Volume | Page | JSON |
 | --- | --- | --- | --- |
-| `#012` | 1 (`#001`–`#348`) | `/palettes/12` | `/palettes/12.json` |
+| `I-012` | 1 (`I-001`–`I-348`) | `/palettes/12` | `/palettes/12.json` |
 | `II-037` | 2 (`II-001`–`II-233`) | `/palettes/v2/37` | `/palettes/v2/37.json` |
 
-Drop the leading zeros in addresses. `#012` and `II-012` are different palettes.
+Drop the leading zeros in addresses. `I-012` and `II-012` are different palettes; the older `#012` still reads as `I-012`.
 
 ## Indexes: `/palettes.json` and `/palettes/v2.json`
 
@@ -21,7 +21,7 @@ About 120 KB and 105 KB, one palette per line: more than many fetch tools return
   "palettes": [
     {
       "number": 12,
-      "label": "#012",
+      "label": "I-012",
       "size": 2,
       "url": "https://www.haishokusokan.com/palettes/12",
       "json": "https://www.haishokusokan.com/palettes/12.json",
