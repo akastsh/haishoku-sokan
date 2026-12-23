@@ -82,7 +82,15 @@ The server also offers two prompts, `choose_palette` and `apply_palette`, which 
 
 ## Paper
 
-The [`paper/`](paper/) folder holds the Haishoku Sōkan component for [Paper](https://paper.design): pick any of the 581 palettes in its Props panel, then add its tokens, UI kit and style guide pages to the file with one command. See [paper/README.md](paper/README.md).
+The Haishoku Sōkan component for [Paper](https://paper.design) is on this repository's [`paper` branch](https://github.com/akastsh/haishoku-sokan/tree/paper/paper): pick any of the 581 palettes in its Props panel, then add its tokens, UI kit and style guide pages to the file with one command. With the desktop app open and Node.js 22:
+
+```
+git clone -b paper --depth 1 https://github.com/akastsh/haishoku-sokan haishoku-sokan-paper
+cd haishoku-sokan-paper
+node paper/install.mjs "<Paper file address>"
+```
+
+[Its README](https://github.com/akastsh/haishoku-sokan/blob/paper/paper/README.md) has the rest.
 
 ## Credit
 
@@ -99,7 +107,7 @@ These records go to PostHog, for the site's own statistics. The full privacy pol
 
 ## Maintaining
 
-This repository holds only what installs: the skill, the plugin manifests, the MCP Registry entry and the Paper component. The component and its commands in `paper/` are built from the site's repository. The skill's evals and build scripts live with the site, beside the MCP server, and the site serves the skill over MCP from a pinned copy, so a change to the skill here is pulled there again.
+This repository holds only what installs: the skill, the plugin manifests, and the MCP Registry entry. The Paper component and its commands, on the `paper` branch, are built from the site's repository. The skill's evals and build scripts live with the site, beside the MCP server, and the site serves the skill over MCP from a pinned copy, so a change to the skill here is pulled there again.
 
 ## License
 
