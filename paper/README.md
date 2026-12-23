@@ -12,12 +12,12 @@ Wada's colors are unchanged and credited to him. The interface colors (backgroun
 ## Install
 
 ```sh
-git clone https://github.com/akastsh/haishoku-sokan
-cd haishoku-sokan
+git clone -b paper --depth 1 https://github.com/akastsh/haishoku-sokan haishoku-sokan-paper
+cd haishoku-sokan-paper
 node paper/install.mjs "https://app.paper.design/file/<your file>"
 ```
 
-Use your file's address from Paper's address bar. The component appears on the page in view. Run the command again to update it; your settings stay.
+Use your file's address from Paper's address bar. The component appears on the page in view. To update it, run `git pull` and the command again; your settings stay.
 
 ## Pick a palette
 
