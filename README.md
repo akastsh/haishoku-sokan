@@ -13,61 +13,7 @@ Browse every palette at [haishokusokan.com](https://www.haishokusokan.com).
 
 ## Install
 
-### Claude Code
-
-```
-/plugin marketplace add akastsh/haishoku-sokan
-/plugin install haishoku-sokan@haishoku-sokan
-```
-
-Or from a terminal: `claude plugin marketplace add akastsh/haishoku-sokan && claude plugin install haishoku-sokan@haishoku-sokan`.
-
-### Claude (web, desktop and mobile)
-
-1. Add the server: open [Haishoku Sōkan in Claude's directory](https://claude.ai/directory/haishoku-sokan) and choose **Connect**. Or add it yourself under **Settings → Connectors → Add custom connector**, with the URL `https://www.haishokusokan.com/api/mcp`.
-2. Add the skill: download `haishoku-sokan.zip` from the [latest release](https://github.com/akastsh/haishoku-sokan/releases/latest) and upload it in **Settings → Capabilities → Skills**.
-
-### Codex and the ChatGPT desktop app
-
-```
-codex plugin marketplace add akastsh/haishoku-sokan
-```
-
-Then open the Plugins Directory (`/plugins` in Codex), choose the Haishoku Sōkan marketplace and install the plugin.
-
-### VS Code and GitHub Copilot
-
-Run **Chat: Install Plugin from Source** from the Command Palette and enter `https://github.com/akastsh/haishoku-sokan`. Plugins need the `chat.plugins.enabled` setting.
-
-### Cursor
-
-```
-git clone https://github.com/akastsh/haishoku-sokan ~/.cursor/plugins/local/haishoku-sokan
-```
-
-Then reload Cursor. Team admins can instead import the repository into a team marketplace.
-
-### Antigravity
-
-```
-agy plugin install https://github.com/akastsh/haishoku-sokan
-```
-
-### Gemini CLI
-
-```
-gemini extensions install https://github.com/akastsh/haishoku-sokan
-```
-
-### Any other agent
-
-Add the skill with [`skills`](https://skills.sh):
-
-```
-npx skills add akastsh/haishoku-sokan
-```
-
-And add the MCP server in your app's settings: `https://www.haishokusokan.com/api/mcp`, Streamable HTTP, no sign-in.
+Each app's steps, for Claude, Codex, ChatGPT, VS Code, Cursor, Antigravity, Gemini CLI and any other agent, are at [haishokusokan.com/agents](https://www.haishokusokan.com/agents).
 
 ## Use
 
@@ -78,11 +24,11 @@ Just ask. For example:
 - "I need light and dark mode colors for a dashboard. Earthy, not too saturated."
 - "Apply palette I-012 to this project."
 
-The server also offers two prompts, `choose_palette` and `apply_palette`, which Claude Code and VS Code list as slash commands (in Claude Code, `/mcp__plugin_haishoku-sokan_haishoku-sokan__choose_palette`).
+The server also offers two prompts, `choose_palette` and `apply_palette`, which Claude Code and VS Code list as slash commands.
 
 ## Paper
 
-The Haishoku Sōkan component for [Paper](https://paper.design) is on this repository's [`paper` branch](https://github.com/akastsh/haishoku-sokan/tree/paper/paper): pick any of the 581 palettes in its Props panel, then add its tokens, UI kit and style guide pages to the file. [Its README](https://github.com/akastsh/haishoku-sokan/blob/paper/paper/README.md) says how to install it.
+The Haishoku Sōkan component for [Paper](https://paper.design) is on this repository's [`paper` branch](https://github.com/akastsh/haishoku-sokan/tree/paper/paper). Its steps are at [haishokusokan.com/agents](https://www.haishokusokan.com/agents#paper).
 
 ## Credit
 

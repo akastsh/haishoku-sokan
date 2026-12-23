@@ -12,7 +12,7 @@
       "name": "haishoku-sokan",
       "source": "./",
       "description": "Color palettes from Sanzō Wada, color combinations from 1933 (581 palettes), with light and dark interface colors derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "category": "design",
       "homepage": "https://www.haishokusokan.com"
     }
