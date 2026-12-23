@@ -56,11 +56,7 @@ Whenever the answer mentions the light and dark interface colors, say in the sam
 
 ## Paper
 
-For a design in [Paper](https://paper.design), the desktop app must be open with the file. The commands are on the `paper` branch of https://github.com/akastsh/haishoku-sokan. Clone it once with `git clone -b paper --depth 1 https://github.com/akastsh/haishoku-sokan haishoku-sokan-paper` and run them from that folder. They need Node.js 22 and nothing else.
-
-- **To add the Haishoku Sōkan component to a file**, run `node paper/install.mjs "<Paper file address>"`. It places the component on the page in view; the person picks a palette in its Props panel.
-- **When the file has the component and the person asks to apply its palette**, run `node paper/apply.mjs "<Paper file address>"`. It reads the component's palette and theme, writes the palette's colors as Paper tokens and draws the cover, the palette page, the UI kit and the tokens pages beside the component, in Light and Dark. Running it again after the palette changes updates them.
-- **Without the component**, use `get_palette` with `format: "tokens"` for the colors and `get_ui_kit` for the UI kit drawn with them, and write those into the file with Paper's own tools.
+For a design in [Paper](https://paper.design), call `get_palette` with `format: "tokens"` for the palette's colors and `get_ui_kit` for the UI kit drawn with them, and write those into the file with Paper's own tools. If the person wants the Haishoku Sōkan component itself, point them to its page, https://github.com/akastsh/haishoku-sokan/tree/paper/paper, which says how to install it.
 
 ## Rules
 
