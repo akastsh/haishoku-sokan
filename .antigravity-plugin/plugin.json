@@ -3,8 +3,7 @@
   "name": "haishoku-sokan",
   "displayName": "Haishoku Sōkan",
   "version": "1.0.0",
-  "description": "Colour palettes from Sanzō Wada's A Dictionary of Color Combinations (581 palettes), with light and dark interface colours derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
-  "logo": "assets/logo.png",
+  "description": "Color palettes from Sanzō Wada, color combinations from 1933 (581 palettes), with light and dark interface colors derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
   "suggestedPrompts": [
     "Suggest a calm, accessible palette for my habit-tracker app",
     "Find Wada palettes close to our brand colour #e0732c",
