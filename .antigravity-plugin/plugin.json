@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "haishoku-sokan",
   "displayName": "Haishoku Sōkan",
-  "version": "1.0.0",
+  "version": "1.0.8",
   "description": "Color palettes from Sanzō Wada, color combinations from 1933 (581 palettes), with light and dark interface colors derived by Haishoku Sōkan. A skill that finds, recommends and applies them, and the Haishoku Sōkan MCP server.",
   "suggestedPrompts": [
     "Suggest a calm, accessible palette for my habit-tracker app",
