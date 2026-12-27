@@ -10,7 +10,7 @@ metadata:
 
 # Haishoku Sōkan palettes
 
-Haishoku Sōkan turns Sanzō Wada's color combinations from 1933 into interface palettes, numbered as in *A Dictionary of Color Combinations*: 348 palettes from Volume 1 (`I-001` to `I-348`) and 233 from Volume 2 (`II-001` to `II-233`). Each palette has Wada's colors, unchanged, plus light and dark interface colors that Haishoku Sōkan derives from that palette alone: background, surface, borders, text, and for each Wada color an `on` (text on the fill), `ui`, `text` and `subtle` variant, all checked for contrast.
+Haishoku Sōkan turns Sanzō Wada's color combinations from the 1930s into interface palettes, numbered as in *A Dictionary of Color Combinations*: 348 palettes from Volume 1 (`I-001` to `I-348`) and 233 from Volume 2 (`II-001` to `II-233`). Each palette has Wada's colors, unchanged, plus light and dark interface colors that Haishoku Sōkan derives from that palette alone: background, surface, borders, text, and for each Wada color an `on` (text on the fill), `ui`, `text` and `subtle` variant, all checked for contrast.
 
 Use this skill to find palettes that fit what someone is making, recommend a few, and put the chosen one into their project.
 
@@ -61,7 +61,7 @@ For a design in [Paper](https://paper.design), call `get_palette` with `format: 
 ## Rules
 
 - **One palette at a time.** Everything shown or applied comes from that palette's own colors. Never mix palettes or add colors from elsewhere.
-- **Credit Wada for his colors only.** Wada's colors are unchanged and credited to Sanzō Wada, color combinations from 1933. Every interface color, tint, step, hue family, tone and temperature is derived by Haishoku Sōkan and is never Wada's.
+- **Credit Wada for his colors only.** Wada's colors are unchanged and credited to Sanzō Wada, color combinations from the 1930s. Every interface color, tint, step, hue family, tone and temperature is derived by Haishoku Sōkan and is never Wada's.
 - **Exact values only.** Quote every hex exactly as that palette's data gives it, attached to that palette. Never round, average or invent a value, and never describe one value as shared by several palettes.
 - **Text must pass contrast.** Put text on a fill in its `on` color, colored text in the `text` variant, and borders and icons in the `ui` variant. Pairs of Wada colors as printed often don't pass; use one for text only when its pair says `level: "text"`.
 - **Labels are per volume.** `I-012` and `II-012` are different palettes. Older `#012` labels still work and mean `I-012`.

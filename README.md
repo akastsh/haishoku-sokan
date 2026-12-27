@@ -32,7 +32,7 @@ The Haishoku Sōkan component for [Paper](https://paper.design) is on this repos
 
 ## Credit
 
-The Wada colors in every palette are unchanged and credited to Sanzō Wada, color combinations from 1933, and numbered as in *A Dictionary of Color Combinations* and its Vol. 2 (`II-` palettes). The interface colors, tints, contrast checks and readings are derived by Haishoku Sōkan from each palette's own colors; they are not Wada's. Derived values are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Wada color data comes from the [`dictionary-of-colour-combinations`](https://github.com/mattdesl/dictionary-of-colour-combinations) package (compiled by Dain M. Blodorn Kim, corrected by Matt DesLauriers) and the [`sanzo-color`](https://github.com/wassilyevich/sanzo-color) package (compiled by wassilyevich), both under the MIT license.
+The Wada colors in every palette are unchanged and credited to Sanzō Wada, color combinations from the 1930s, and numbered as in *A Dictionary of Color Combinations* and its Vol. 2 (`II-` palettes). The interface colors, tints, contrast checks and readings are derived by Haishoku Sōkan from each palette's own colors; they are not Wada's. Derived values are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Wada color data comes from the [`dictionary-of-colour-combinations`](https://github.com/mattdesl/dictionary-of-colour-combinations) package (compiled by Dain M. Blodorn Kim, corrected by Matt DesLauriers) and the [`sanzo-color`](https://github.com/wassilyevich/sanzo-color) package (compiled by wassilyevich), both under the MIT license.
 
 ## Privacy
 
