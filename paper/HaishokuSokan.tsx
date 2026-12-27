@@ -711,7 +711,7 @@ export default function HaishokuSokan({
           { alignItems: 'flex-end', justifyContent: 'flex-end' },
           <>
             <span style={{ fontFamily: SERIF, fontSize: 15, fontWeight: 600, lineHeight: '20px', color: t.cornerInk }}>Haishoku Sōkan</span>
-            <span style={{ fontFamily: SERIF, fontSize: 13, lineHeight: '16px', color: t.cornerMuted }}>Color combinations from 1933</span>
+            <span style={{ fontFamily: SERIF, fontSize: 13, lineHeight: '16px', color: t.cornerMuted }}>Color combinations from the 1930s</span>
           </>,
         )}
         {top}

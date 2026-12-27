@@ -10,7 +10,7 @@ metadata:
 
 # Haishoku Sōkan palettes
 
-Haishoku Sōkan turns Sanzō Wada's color combinations from 1933 into interface palettes, numbered as in *A Dictionary of Color Combinations*: 348 palettes from Volume 1 (`I-001` to `I-348`) and 233 from Volume 2 (`II-001` to `II-233`). Each palette has Wada's colors, unchanged, plus light and dark interface colors that Haishoku Sōkan derives from that palette alone: background, surface, borders, text, and for each Wada color an `on` (text on the fill), `ui`, `text` and `subtle` variant, all checked for contrast.
+Haishoku Sōkan turns Sanzō Wada's color combinations from the 1930s into interface palettes, numbered as in *A Dictionary of Color Combinations*: 348 palettes from Volume 1 (`I-001` to `I-348`) and 233 from Volume 2 (`II-001` to `II-233`). Each palette has Wada's colors, unchanged, plus light and dark interface colors that Haishoku Sōkan derives from that palette alone: background, surface, borders, text, and for each Wada color an `on` (text on the fill), `ui`, `text` and `subtle` variant, all checked for contrast.
 
 Use this skill to find palettes that fit what someone is making, recommend a few, and put the chosen one into their project.
 
@@ -56,16 +56,12 @@ Whenever the answer mentions the light and dark interface colors, say in the sam
 
 ## Paper
 
-For a design in [Paper](https://paper.design), the desktop app must be open with the file. The commands live in the `paper/` folder of https://github.com/akastsh/haishoku-sokan (an installed plugin's folder holds the same files); clone it if neither is at hand. They need Node.js 22 and nothing else.
-
-- **To add the Haishoku Sōkan component to a file**, run `node paper/install.mjs "<Paper file address>"`. It places the component on the page in view; the person picks a palette in its Props panel.
-- **When the file has the component and the person asks to apply its palette**, run `node paper/apply.mjs "<Paper file address>"`. It reads the component's palette and theme, writes the palette's colors as Paper tokens and draws the cover, the palette page, the UI kit and the tokens pages beside the component, in Light and Dark. Running it again after the palette changes updates them.
-- **Without the component**, use `get_palette` with `format: "tokens"` for the colors and `get_ui_kit` for the UI kit drawn with them, and write those into the file with Paper's own tools.
+For a design in [Paper](https://paper.design), call `get_palette` with `format: "tokens"` for the palette's colors and `get_ui_kit` for the UI kit drawn with them, and write those into the file with Paper's own tools. If the person wants the Haishoku Sōkan component itself, point them to https://www.haishokusokan.com/agents#paper.
 
 ## Rules
 
 - **One palette at a time.** Everything shown or applied comes from that palette's own colors. Never mix palettes or add colors from elsewhere.
-- **Credit Wada for his colors only.** Wada's colors are unchanged and credited to Sanzō Wada, color combinations from 1933. Every interface color, tint, step, hue family, tone and temperature is derived by Haishoku Sōkan and is never Wada's.
+- **Credit Wada for his colors only.** Wada's colors are unchanged and credited to Sanzō Wada, color combinations from the 1930s. Every interface color, tint, step, hue family, tone and temperature is derived by Haishoku Sōkan and is never Wada's.
 - **Exact values only.** Quote every hex exactly as that palette's data gives it, attached to that palette. Never round, average or invent a value, and never describe one value as shared by several palettes.
 - **Text must pass contrast.** Put text on a fill in its `on` color, colored text in the `text` variant, and borders and icons in the `ui` variant. Pairs of Wada colors as printed often don't pass; use one for text only when its pair says `level: "text"`.
 - **Labels are per volume.** `I-012` and `II-012` are different palettes. Older `#012` labels still work and mean `I-012`.

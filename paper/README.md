@@ -1,6 +1,6 @@
 # Haishoku Sōkan for Paper
 
-A [Paper](https://paper.design) component for building interface color systems from Sanzō Wada's palettes: 581 palettes and 184 colors, color combinations from 1933. Pick a palette, and your agent adds its tokens to the file and draws its style guide: a cover, the palette, a UI kit and the tokens, each in Light and Dark.
+A [Paper](https://paper.design) component for building interface color systems from Sanzō Wada's palettes: 581 palettes and 184 colors, color combinations from the 1930s. Pick a palette, and your agent adds its tokens to the file and draws its style guide: a cover, the palette, a UI kit and the tokens, each in Light and Dark.
 
 Wada's colors are unchanged and credited to him. The interface colors (backgrounds, surfaces, text, borders and the tints of each color) are derived by Haishoku Sōkan from each palette alone.
 

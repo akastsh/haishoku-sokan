@@ -1195,7 +1195,7 @@
   </div>
   <div layer-name="Footer" style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', flexShrink: '0', justifyContent: 'space-between', paddingTop: '24px' }}>
     <span layer-name="Palette credit" style={{ boxSizing: 'border-box', color: 'var(--color-page-text-muted)', display: 'inline-block', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '18px', overflowWrap: 'anywhere', whiteSpace: 'pre-wrap', width: '588px' }}>
-      Sanzō Wada, color combinations from 1933.<br />Adapted for software interfaces by Haishoku Sōkan.
+      Sanzō Wada, color combinations from the 1930s.<br />Adapted for software interfaces by Haishoku Sōkan.
     </span>
     <span style={{ boxSizing: 'border-box', color: 'var(--color-page-text-muted)', display: 'inline-block', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '18px', overflowWrap: 'anywhere' }}>
       haishokusokan.com
