@@ -537,11 +537,11 @@
         <div layer-name="Up next · support-2" style={{ backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', justifyContent: 'space-between', padding: '18px', width: '400px' }}>
           <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
             <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexGrow: '1', gap: '16px' }}>
-              <div style={{ alignItems: 'center', borderColor: 'var(--color-ui-support-2-on-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', height: '64px', justifyContent: 'center', width: '64px' }}>
-                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', borderColor: 'var(--color-ui-accent-tile-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', height: '64px', justifyContent: 'center', width: '64px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
                   WED
                 </p>
-                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '22px', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: '28px', overflowWrap: 'anywhere' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '22px', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: '28px', overflowWrap: 'anywhere' }}>
                   23
                 </p>
               </div>
@@ -561,18 +561,18 @@
           <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
             <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '8px' }}>
               <div style={{ boxSizing: 'border-box', display: 'flex', gap: '2px' }}>
-                <div style={{ alignItems: 'center', borderColor: 'var(--color-ui-support-2-on-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
+                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-1)', borderColor: 'var(--color-ui-support-1-tile-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-1-on)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
                     HS
                   </p>
                 </div>
-                <div style={{ alignItems: 'center', borderColor: 'var(--color-ui-support-2-on-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
+                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', borderColor: 'var(--color-ui-primary-tile-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
                     MO
                   </p>
                 </div>
-                <div style={{ alignItems: 'center', borderColor: 'var(--color-ui-support-2-on-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
+                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', borderColor: 'var(--color-ui-accent-tile-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
                     KT
                   </p>
                 </div>
@@ -1011,7 +1011,7 @@
           </div>
         </div>
         <div layer-name="Order list" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
-          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+          <div layer-name="Order" style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
             <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
               1048
             </p>
