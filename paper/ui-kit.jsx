@@ -27,7 +27,7 @@
     </div>
   </div>
   <div layer-name="Band 1 · Bar" style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '24px', height: '82px' }}>
-    <div layer-name="Brand · ink" style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', justifyContent: 'space-between', paddingLeft: '18px', paddingRight: '13px', width: '400px' }}>
+    <div layer-name="Brand · ink" style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', justifyContent: 'space-between', paddingInline: '18px', width: '400px' }}>
       <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '14px' }}>
         <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '3px', width: '32px' }}>
           <div style={{ backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', flexShrink: '0', height: '6px', width: '32px' }} />
@@ -40,19 +40,19 @@
         </p>
       </div>
       <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink-border)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
+        <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-ink-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
           <svg width="20" height="20" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '16px', height: '16px', flexShrink: '0' }}>
             <path d="M9 3v12M3 9h12" fill="none" stroke="var(--color-ink-text)" strokeWidth="2" />
           </svg>
         </div>
-        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
+        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', borderColor: 'var(--color-ui-accent-ink-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
           <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
             MO
           </p>
         </div>
       </div>
     </div>
-    <div layer-name="Search · surface" style={{ alignItems: 'center', backgroundColor: 'var(--color-surface)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', gap: '32px', paddingLeft: '18px', paddingRight: '13px' }}>
+    <div layer-name="Search · surface" style={{ alignItems: 'center', backgroundColor: 'var(--color-surface)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', gap: '32px', paddingInline: '18px' }}>
       <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
         <svg width="20" height="20" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '20px', height: '20px', flexShrink: '0' }}>
           <circle cx="8" cy="8" r="5.5" fill="none" stroke="var(--color-text)" strokeWidth="1.8" />
@@ -74,12 +74,12 @@
         </p>
       </div>
       <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-background)', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+        <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
           <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
             Filters
           </p>
         </div>
-        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+        <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', borderColor: 'var(--color-ui-primary-ui)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
           <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
             Search
           </p>
@@ -93,8 +93,8 @@
         <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
           Kiln &amp; Co. · Winter
         </p>
-        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
-          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '11px', fontWeight: 600, lineHeight: '14px', overflowWrap: 'anywhere' }}>
+        <div style={{ boxSizing: 'border-box', display: 'flex' }}>
+          <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
             2 days left
           </p>
         </div>
@@ -163,7 +163,7 @@
           Celadon, shino and tenmoku, until Sunday
         </p>
       </div>
-      <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'space-between', paddingInline: '12px' }}>
+      <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'space-between', paddingInline: '12px' }}>
         <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
           Shop the set
         </p>
@@ -192,7 +192,7 @@
           </div>
           <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '6px' }}>
             <div style={{ boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
-              <div style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', height: '178px', justifyContent: 'space-between', width: '36px' }}>
+              <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', height: '178px', justifyContent: 'space-between', width: '36px' }}>
                 <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '11px', lineHeight: '14px', overflowWrap: 'anywhere' }}>
                   1,300
                 </p>
@@ -239,7 +239,7 @@
           </div>
           <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
             <div style={{ backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '8px', paddingInline: '12px' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
                 Ramp
               </p>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
@@ -247,7 +247,7 @@
               </p>
             </div>
             <div style={{ backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '8px', paddingInline: '12px' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
                 Hold
               </p>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
@@ -255,7 +255,7 @@
               </p>
             </div>
             <div style={{ backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '8px', paddingInline: '12px' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
                 Cone
               </p>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
@@ -264,12 +264,12 @@
             </div>
           </div>
           <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', borderColor: 'var(--color-ui-primary-ui)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Save program
               </p>
             </div>
-            <div style={{ alignItems: 'center', borderColor: 'var(--color-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Pause
               </p>
@@ -310,14 +310,14 @@
                 </div>
               </div>
               <div layer-name="Week" style={{ boxSizing: 'border-box', display: 'flex', gap: '3px' }}>
-                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '1', gap: '5px', height: '56px', paddingTop: '10px' }}>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 700, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-1-on)', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '1', gap: '5px', height: '56px', paddingTop: '10px' }}>
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-1)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 700, lineHeight: '16px', overflowWrap: 'anywhere' }}>
                     M
                   </p>
                   <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '2px' }}>
-                    <div style={{ backgroundColor: 'var(--color-ui-primary-on-dark)', boxSizing: 'border-box', flexShrink: '0', height: '4px', width: '4px' }} />
-                    <div style={{ backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', flexShrink: '0', height: '4px', width: '4px' }} />
-                    <div style={{ backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', flexShrink: '0', height: '4px', width: '4px' }} />
+                    <div style={{ backgroundColor: 'var(--color-ui-support-1)', boxSizing: 'border-box', flexShrink: '0', height: '4px', width: '4px' }} />
+                    <div style={{ backgroundColor: 'var(--color-ui-support-1)', boxSizing: 'border-box', flexShrink: '0', height: '4px', width: '4px' }} />
+                    <div style={{ backgroundColor: 'var(--color-ui-support-1)', boxSizing: 'border-box', flexShrink: '0', height: '4px', width: '4px' }} />
                   </div>
                 </div>
                 <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-1-subtle)', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '1', gap: '5px', height: '56px', paddingTop: '10px' }}>
@@ -383,15 +383,15 @@
                 </svg>
               </div>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
-                Studio opens in 52 min
+                Opens in 52 min
               </p>
             </div>
           </div>
           <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '24px', height: '188px' }}>
             <div layer-name="Check-in · primary" style={{ backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', height: '188px', padding: '18px', width: '188px' }}>
               <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', flexGrow: '1', gap: '10px' }}>
-                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '40px', justifyContent: 'center', width: '40px' }}>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '18px', fontWeight: 700, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '40px', justifyContent: 'center', width: '40px' }}>
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-text)', fontFamily: '"Inter", system-ui', fontSize: '18px', fontWeight: 700, lineHeight: '22px', overflowWrap: 'anywhere' }}>
                     2
                   </p>
                 </div>
@@ -399,8 +399,8 @@
                   <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
                     Hana Sato
                   </p>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
-                    Wheel lesson
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                    Wheel class
                   </p>
                 </div>
               </div>
@@ -408,19 +408,19 @@
                 <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '32px', fontWeight: 700, letterSpacing: '-0.03em', lineHeight: '36px', overflowWrap: 'anywhere' }}>
                   12:00
                 </p>
-                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
                   to start
                 </p>
               </div>
               <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary-on)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                     Check in
                   </p>
                 </div>
-                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
+                <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-ui-primary-on)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
                   <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '16px', height: '16px', flexShrink: '0' }}>
-                    <path d="M3 4h12v8H8l-3 3v-3H3z" fill="none" stroke="var(--color-ui-support-2-on)" strokeWidth="1.6" />
+                    <path d="M3 4h12v8H8l-3 3v-3H3z" fill="none" stroke="var(--color-ui-primary-on)" strokeWidth="1.6" />
                   </svg>
                 </div>
               </div>
@@ -483,8 +483,8 @@
         <div layer-name="Voice note · dark primary subtle" style={{ backgroundColor: 'var(--color-dark-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', justifyContent: 'space-between', padding: '18px', width: '400px' }}>
           <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
             <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '10px' }}>
-              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
-                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-text)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
                   HS
                 </p>
               </div>
@@ -497,14 +497,14 @@
                 </p>
               </div>
             </div>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-1)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '48px' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-1)', borderColor: 'var(--color-ui-support-1-ink-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '48px' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-1-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
                 1.5×
               </p>
             </div>
           </div>
           <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', borderColor: 'var(--color-ui-accent-ink-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
               <svg width="14" height="14" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '14px', height: '14px', flexShrink: '0' }}>
                 <path d="M3 1.5l9 5.5-9 5.5z" fill="var(--color-ui-accent-on)" />
               </svg>
@@ -517,17 +517,17 @@
             </p>
           </div>
           <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', borderColor: 'var(--color-ui-primary-ink-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 500, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Transcript
               </p>
             </div>
-            <div style={{ alignItems: 'center', borderColor: 'var(--color-ink-border)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-ink-text-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 500, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Reply
               </p>
             </div>
-            <div style={{ alignItems: 'center', borderColor: 'var(--color-ink-border)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-ink-text-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 500, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Save to piece
               </p>
@@ -537,11 +537,11 @@
         <div layer-name="Up next · support-2" style={{ backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', justifyContent: 'space-between', padding: '18px', width: '400px' }}>
           <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
             <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexGrow: '1', gap: '16px' }}>
-              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', height: '64px', justifyContent: 'center', width: '64px' }}>
-                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on-dark)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+              <div style={{ alignItems: 'center', borderColor: 'var(--color-ui-support-2-on-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', height: '64px', justifyContent: 'center', width: '64px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
                   WED
                 </p>
-                <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '22px', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: '28px', overflowWrap: 'anywhere' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '22px', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: '28px', overflowWrap: 'anywhere' }}>
                   23
                 </p>
               </div>
@@ -549,40 +549,40 @@
                 <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '22px', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: '28px', overflowWrap: 'anywhere' }}>
                   Glaze lab
                 </p>
-                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
                   14:00 – 16:30 · Room 2
                 </p>
               </div>
             </div>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', opacity: '0.7', overflowWrap: 'anywhere' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
               Up next
             </p>
           </div>
           <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
             <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '8px' }}>
               <div style={{ boxSizing: 'border-box', display: 'flex', gap: '2px' }}>
-                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
+                <div style={{ alignItems: 'center', borderColor: 'var(--color-ui-support-2-on-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
                     HS
                   </p>
                 </div>
-                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
+                <div style={{ alignItems: 'center', borderColor: 'var(--color-ui-support-2-on-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
                     MO
                   </p>
                 </div>
-                <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
-                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
+                <div style={{ alignItems: 'center', borderColor: 'var(--color-ui-support-2-on-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
+                  <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '10px', fontWeight: 600, lineHeight: '12px', overflowWrap: 'anywhere' }}>
                     KT
                   </p>
                 </div>
               </div>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 500, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 500, lineHeight: '16px', overflowWrap: 'anywhere' }}>
                 +3 going
               </p>
             </div>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-2-on)', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-2)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Join
               </p>
             </div>
@@ -604,7 +604,7 @@
             <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 500, lineHeight: '20px', overflowWrap: 'anywhere' }}>
               Name on the foot
             </p>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-background)', borderBottomColor: 'var(--color-ui-primary)', borderBottomStyle: 'solid', borderBottomWidth: '2px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '36px', paddingInline: '12px' }}>
+            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-background)', borderBottomColor: 'var(--color-ui-primary-ui)', borderBottomStyle: 'solid', borderBottomWidth: '2px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '36px', paddingInline: '12px' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Mika O.
               </p>
@@ -615,17 +615,17 @@
               Glaze
             </p>
             <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
+              <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
                 <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                   Celadon
                 </p>
               </div>
-              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-background)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
+              <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
                 <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 500, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                   Shino
                 </p>
               </div>
-              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-background)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
+              <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
                 <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 500, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                   Tenmoku
                 </p>
@@ -634,7 +634,7 @@
           </div>
           <div style={{ boxSizing: 'border-box', display: 'flex', gap: '24px' }}>
             <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '10px' }}>
-              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', borderColor: 'var(--color-ui-primary-ui)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '24px', justifyContent: 'center', width: '24px' }}>
                 <svg width="14" height="14" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '14px', height: '14px', flexShrink: '0' }}>
                   <path d="M2.5 7.5l3 3 6-7" fill="none" stroke="var(--color-ui-primary-on)" strokeWidth="2" />
                 </svg>
@@ -650,7 +650,7 @@
               </p>
             </div>
           </div>
-          <div layer-name="Submit" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'space-between', paddingInline: '12px' }}>
+          <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', borderColor: 'var(--color-ui-primary-ui)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'space-between', paddingInline: '12px' }}>
             <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
               Add to order
             </p>
@@ -664,7 +664,7 @@
             <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 500, lineHeight: '22px', overflowWrap: 'anywhere' }}>
               Kiln alerts
             </p>
-            <div style={{ backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '20px', justifyContent: 'end', padding: '3px', width: '36px' }}>
+            <div style={{ backgroundColor: 'var(--color-ui-accent)', borderColor: 'var(--color-ui-accent-ink-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '20px', justifyContent: 'end', padding: '2px', width: '36px' }}>
               <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
             </div>
           </div>
@@ -672,7 +672,7 @@
             <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 500, lineHeight: '22px', overflowWrap: 'anywhere' }}>
               Newsletter
             </p>
-            <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '20px', padding: '3px', width: '36px' }}>
+            <div style={{ backgroundColor: 'var(--color-ink)', borderColor: 'var(--color-ink-text-muted)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '20px', padding: '2px', width: '36px' }}>
               <div style={{ backgroundColor: 'var(--color-ink-text-muted)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
             </div>
           </div>
@@ -680,7 +680,7 @@
             <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 500, lineHeight: '22px', overflowWrap: 'anywhere' }}>
               Open studio
             </p>
-            <div style={{ backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '20px', justifyContent: 'end', padding: '3px', width: '36px' }}>
+            <div style={{ backgroundColor: 'var(--color-ui-accent)', borderColor: 'var(--color-ui-accent-ink-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '20px', justifyContent: 'end', padding: '2px', width: '36px' }}>
               <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
             </div>
           </div>
@@ -692,12 +692,12 @@
             <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
               Gift card
             </p>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
               •• 4821
             </p>
           </div>
           <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '4px' }}>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
               Balance
             </p>
             <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '32px', fontWeight: 700, letterSpacing: '-0.03em', lineHeight: '36px', overflowWrap: 'anywhere' }}>
@@ -705,12 +705,12 @@
             </p>
           </div>
           <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center', paddingInline: '12px' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', borderColor: 'var(--color-ui-accent-ink-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center', paddingInline: '12px' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Redeem
               </p>
             </div>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink-border)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center', paddingInline: '12px' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-ink-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center', paddingInline: '12px' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Send
               </p>
@@ -718,22 +718,22 @@
           </div>
         </div>
         <div layer-name="Icon buttons" style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', flexWrap: 'wrap', gap: '24px', height: '188px', width: '188px' }}>
-          <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '82px', justifyContent: 'center', width: '82px' }}>
+          <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', borderColor: 'var(--color-ui-accent-ui)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '82px', justifyContent: 'center', width: '82px' }}>
             <svg width="30" height="30" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '30px', height: '30px', flexShrink: '0' }}>
               <path d="M10 16s-6-3.6-6-8a3.4 3.4 0 016-2.2A3.4 3.4 0 0116 8c0 4.4-6 8-6 8z" fill="var(--color-ui-accent-on)" />
             </svg>
           </div>
-          <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-1)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '82px', justifyContent: 'center', width: '82px' }}>
+          <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-1)', borderColor: 'var(--color-ui-support-1-ui)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '82px', justifyContent: 'center', width: '82px' }}>
             <svg width="28" height="28" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '28px', height: '28px', flexShrink: '0' }}>
               <path d="M5 3h10v14l-5-3-5 3z" fill="var(--color-ui-support-1-on)" />
             </svg>
           </div>
-          <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '82px', justifyContent: 'center', width: '82px' }}>
+          <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-2)', borderColor: 'var(--color-ui-support-2-ui)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '82px', justifyContent: 'center', width: '82px' }}>
             <svg width="28" height="28" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '28px', height: '28px', flexShrink: '0' }}>
               <path d="M10 3v10M5 8l5 5 5-5M4 17h12" fill="none" stroke="var(--color-ui-support-2-on)" strokeWidth="2" />
             </svg>
           </div>
-          <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '82px', justifyContent: 'center', width: '82px' }}>
+          <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-primary)', borderColor: 'var(--color-ui-primary-ui)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '82px', justifyContent: 'center', width: '82px' }}>
             <svg width="28" height="28" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '28px', height: '28px', flexShrink: '0' }}>
               <path d="M10 3v14M3 10h14" fill="none" stroke="var(--color-ui-primary-on)" strokeWidth="2.2" />
             </svg>
@@ -781,13 +781,13 @@
             </div>
           </div>
           <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent-deep)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent-deep)', borderColor: 'var(--color-surface)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
               <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Collect
               </p>
             </div>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-1)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-1-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-surface)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-surface)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
                 Dismiss all
               </p>
             </div>
@@ -800,7 +800,7 @@
         <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
           Drying room
         </p>
-        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', display: 'flex', height: '28px', paddingInline: '10px' }}>
+        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent)', borderColor: 'var(--color-ui-accent-ink-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '28px', paddingInline: '10px' }}>
           <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
             Live
           </p>
@@ -947,7 +947,7 @@
           </div>
         </div>
         <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
-          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
             Oct · Nov · Dec
           </p>
           <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
@@ -971,7 +971,7 @@
       </div>
       <div style={{ boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
         <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '2px' }}>
-          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
             Humidity
           </p>
           <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
@@ -979,7 +979,7 @@
           </p>
         </div>
         <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '2px' }}>
-          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
             Room
           </p>
           <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
@@ -987,7 +987,7 @@
           </p>
         </div>
         <div style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '2px' }}>
-          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
             Ready
           </p>
           <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
@@ -997,198 +997,522 @@
       </div>
     </div>
   </div>
-  <div layer-name="Band 4" style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '24px', height: '294px' }}>
-    <div layer-name="Ticket · surface" style={{ backgroundImage: 'radial-gradient(circle at 168px 0px, transparent 18px, var(--color-surface) 18px), radial-gradient(circle at 168px 100%, transparent 18px, var(--color-surface) 18px)', backgroundPosition: 'top, bottom', backgroundRepeat: 'no-repeat, no-repeat', backgroundSize: '100% 50%, 100% 50%', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '36px', minWidth: '0px', overflow: 'clip', padding: '18px', position: 'relative', width: '824px' }}>
-      <div layer-name="Code" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', justifyContent: 'space-between', width: '132px' }}>
-        <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', flexWrap: 'wrap', gap: '2px', height: '64px', width: '64px' }}>
-          <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', flexShrink: '0', height: '31px', width: '31px' }} />
-          <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
-          <div style={{ backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
-          <div style={{ backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
-          <div style={{ backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
-          <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', flexShrink: '0', height: '31px', width: '31px' }} />
-        </div>
-        <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-          <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Bitter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
-            KC-0111-B4
+  <div layer-name="Band 4" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px' }}>
+    <div layer-name="Sales row" style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '24px', height: '400px' }}>
+      <div layer-name="Latest orders · surface" style={{ backgroundColor: 'var(--color-surface)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '8px', padding: '18px', width: '824px' }}>
+        <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'space-between' }}>
+          <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '22px', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: '28px', overflowWrap: 'anywhere' }}>
+            Latest orders
           </p>
-          <svg width="132" height="60" viewBox="0 0 132 60" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '132px', height: '60px', flexShrink: '0' }}>
-            <path d="M1 0v60M5 0v60M8 0v60M13 0v60M15 0v60M20 0v60M25 0v60M27 0v60M31 0v60M36 0v60M38 0v60M43 0v60M46 0v60M50 0v60M52 0v60M57 0v60M62 0v60M64 0v60M69 0v60M71 0v60M75 0v60M80 0v60M83 0v60M87 0v60M89 0v60M94 0v60M98 0v60M101 0v60M106 0v60M108 0v60M113 0v60M117 0v60M120 0v60M124 0v60M127 0v60M131 0v60" fill="none" stroke="var(--color-ink)" strokeWidth="2" />
-            <path d="M10.5 0v60M33.5 0v60M59.5 0v60M91.5 0v60M110.5 0v60" fill="none" stroke="var(--color-ink)" strokeWidth="3" />
-          </svg>
-        </div>
-      </div>
-      <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', justifyContent: 'space-between' }}>
-        <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
-          <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '56px', fontWeight: 700, letterSpacing: '-0.04em', lineHeight: '60px', overflowWrap: 'anywhere' }}>
-              Raku night
-            </p>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '14px', lineHeight: '20px', overflowWrap: 'anywhere' }}>
-              Outdoor firing · 3 h 30 min
-            </p>
-          </div>
-          <div style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '56px', fontWeight: 700, letterSpacing: '-0.04em', lineHeight: '60px', overflowWrap: 'anywhere' }}>
-              B4
-            </p>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '14px', lineHeight: '20px', overflowWrap: 'anywhere' }}>
-              Seat
-            </p>
-          </div>
-        </div>
-        <div layer-name="Ticket actions" style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-          <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', gap: '8px', height: '32px', paddingInline: '12px' }}>
-            <svg width="14" height="14" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '14px', height: '14px', flexShrink: '0' }}>
-              <path d="M2 3h10v9H2zM2 6h10M5 1v3M9 1v3" fill="none" stroke="var(--color-ink-text)" strokeWidth="1.5" />
-            </svg>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
-              Add to calendar
-            </p>
-          </div>
-          <div style={{ alignItems: 'center', borderColor: 'var(--color-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+          <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', paddingInline: '12px' }}>
             <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
-              Transfer seat
+              Export
             </p>
           </div>
         </div>
-        <div layer-name="Ticket cells · same in Dark" style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-          <div style={{ backgroundColor: 'var(--color-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '12px', paddingInline: '16px' }}>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
-              Date
+        <div layer-name="Order list" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
+          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
+              1048
             </p>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
-              Jan 11
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexBasis: '0px', flexGrow: '1', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Tea bowls, set of 4
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '140px' }}>
+              Aiko Mori
+            </p>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', width: '96px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-series-1)', borderColor: 'var(--color-ui-series-1-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-1-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Bowls
+                </p>
+              </div>
+            </div>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '72px' }}>
+              Paid
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere', textAlign: 'right', width: '48px' }}>
+              $96
             </p>
           </div>
-          <div style={{ backgroundColor: 'var(--color-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '12px', paddingInline: '16px' }}>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
-              Doors
+          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
+              1047
             </p>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
-              18:00
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexBasis: '0px', flexGrow: '1', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Ash dinner plate
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '140px' }}>
+              Ren Ishida
+            </p>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', width: '96px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-series-2)', borderColor: 'var(--color-ui-series-2-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-2-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Plates
+                </p>
+              </div>
+            </div>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '72px' }}>
+              Packed
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere', textAlign: 'right', width: '48px' }}>
+              $48
             </p>
           </div>
-          <div style={{ backgroundColor: 'var(--color-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '12px', paddingInline: '16px' }}>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
-              Guest
+          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
+              1046
             </p>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
-              Mika Oda
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexBasis: '0px', flexGrow: '1', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Tall mug
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '140px' }}>
+              Mei Sato
+            </p>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', width: '96px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-series-3)', borderColor: 'var(--color-ui-series-3-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-3-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Mugs
+                </p>
+              </div>
+            </div>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '72px' }}>
+              Shipped
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere', textAlign: 'right', width: '48px' }}>
+              $32
             </p>
           </div>
-          <div style={{ backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '12px', paddingInline: '16px' }}>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
-              Clay
+          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
+              1045
             </p>
-            <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-primary-on)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
-              2 kg
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexBasis: '0px', flexGrow: '1', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Bud vase
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '140px' }}>
+              Kenji Ueda
+            </p>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', width: '96px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-series-4)', borderColor: 'var(--color-ui-series-4-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-4-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Vases
+                </p>
+              </div>
+            </div>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '72px' }}>
+              Paid
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere', textAlign: 'right', width: '48px' }}>
+              $54
+            </p>
+          </div>
+          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
+              1044
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexBasis: '0px', flexGrow: '1', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Side-handle pot
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '140px' }}>
+              Sora Hayashi
+            </p>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', width: '96px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-series-5)', borderColor: 'var(--color-ui-series-5-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-5-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Teapots
+                </p>
+              </div>
+            </div>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '72px' }}>
+              In kiln
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere', textAlign: 'right', width: '48px' }}>
+              $120
+            </p>
+          </div>
+          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
+              1043
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexBasis: '0px', flexGrow: '1', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Hanging planter
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '140px' }}>
+              Noa Endo
+            </p>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', width: '96px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-series-6)', borderColor: 'var(--color-ui-series-6-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-6-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Planters
+                </p>
+              </div>
+            </div>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '72px' }}>
+              Shipped
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere', textAlign: 'right', width: '48px' }}>
+              $66
+            </p>
+          </div>
+          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
+              1042
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexBasis: '0px', flexGrow: '1', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Wall tiles, box of 12
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '140px' }}>
+              Yuki Kato
+            </p>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', width: '96px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-series-7)', borderColor: 'var(--color-ui-series-7-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-7-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Tiles
+                </p>
+              </div>
+            </div>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '72px' }}>
+              Packed
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere', textAlign: 'right', width: '48px' }}>
+              $84
+            </p>
+          </div>
+          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
+              1041
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexBasis: '0px', flexGrow: '1', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Lidded jar
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '140px' }}>
+              Emi Okada
+            </p>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', width: '96px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-series-8)', borderColor: 'var(--color-ui-series-8-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-8-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Jars
+                </p>
+              </div>
+            </div>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '72px' }}>
+              Paid
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere', textAlign: 'right', width: '48px' }}>
+              $72
+            </p>
+          </div>
+          <div layer-name="Order" style={{ alignItems: 'center', borderTopColor: 'var(--color-border)', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '36px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere', width: '40px' }}>
+              1040
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexBasis: '0px', flexGrow: '1', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Serving tray
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '140px' }}>
+              Jun Abe
+            </p>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', width: '96px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-series-9)', borderColor: 'var(--color-ui-series-9-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-9-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Trays
+                </p>
+              </div>
+            </div>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere', width: '72px' }}>
+              In kiln
+            </p>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', flexShrink: '0', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere', textAlign: 'right', width: '48px' }}>
+              $58
             </p>
           </div>
         </div>
       </div>
-      <div layer-name="Cut line" style={{ borderLeftColor: 'var(--color-border-strong)', borderLeftStyle: 'dashed', borderLeftWidth: '2px', bottom: '18px', boxSizing: 'border-box', left: '167px', position: 'absolute', top: '18px', width: '0px' }} />
-    </div>
-    <div layer-name="Plan · accent" style={{ backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', justifyContent: 'space-between', padding: '18px' }}>
-      <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
-        <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '22px', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: '28px', overflowWrap: 'anywhere' }}>
-          Studio plan
-        </p>
-        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', height: '24px', paddingInline: '8px' }}>
-          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '11px', fontWeight: 600, lineHeight: '14px', overflowWrap: 'anywhere' }}>
-            Renews Feb 1
+      <div layer-name="Sold this month · surface" style={{ backgroundColor: 'var(--color-surface)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', gap: '12px', padding: '18px' }}>
+        <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'space-between' }}>
+          <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '22px', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: '28px', overflowWrap: 'anywhere' }}>
+            Sold this month
+          </p>
+          <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 500, lineHeight: '20px', overflowWrap: 'anywhere' }}>
+            412
           </p>
         </div>
-      </div>
-      <div style={{ boxSizing: 'border-box', display: 'flex', gap: '16px' }}>
-        <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '1', gap: '12px' }}>
-          <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
-              <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '18px', height: '18px', flexShrink: '0' }}>
-                <circle cx="9" cy="9" r="6.5" fill="none" stroke="var(--color-ink-text)" strokeWidth="1.6" />
-                <circle cx="9" cy="9" r="2" fill="var(--color-ink-text)" />
-              </svg>
-            </div>
-            <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
-                Wheel time
+        <div layer-name="Mosaic" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '4px' }}>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '4px', height: '128px' }}>
+            <div style={{ backgroundColor: 'var(--color-ui-series-1)', borderColor: 'var(--color-ui-series-1-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '212', justifyContent: 'space-between', padding: '7px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-1-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Bowls
               </p>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
-                Weekdays, open hours
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-1-on)', fontFamily: '"Inter", system-ui', fontSize: '32px', fontWeight: 700, letterSpacing: '-0.03em', lineHeight: '36px', overflowWrap: 'anywhere' }}>
+                100
               </p>
             </div>
-          </div>
-          <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
-              <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '18px', height: '18px', flexShrink: '0' }}>
-                <path d="M9 2c2.5 3 4.5 5 4.5 8a4.5 4.5 0 0 1-9 0c0-1.8 1-3 2-4 .3 1.5 1 2.3 2 2.5C8 6.5 8.2 4 9 2z" fill="var(--color-ink-text)" />
-              </svg>
-            </div>
-            <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
-                First pick
+            <div style={{ backgroundColor: 'var(--color-ui-series-2)', borderColor: 'var(--color-ui-series-2-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '148', justifyContent: 'space-between', padding: '7px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-2-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Plates
               </p>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
-                Of each firing
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-2-on)', fontFamily: '"Inter", system-ui', fontSize: '32px', fontWeight: 700, letterSpacing: '-0.03em', lineHeight: '36px', overflowWrap: 'anywhere' }}>
+                70
               </p>
             </div>
           </div>
-          <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
-            <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: '32px' }}>
-              <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '18px', height: '18px', flexShrink: '0' }}>
-                <path d="M4 6h10l-1 10H5z" fill="none" stroke="var(--color-ink-text)" strokeWidth="1.6" />
-                <path d="M6.5 6V4.5a2.5 2.5 0 0 1 5 0V6" fill="none" stroke="var(--color-ink-text)" strokeWidth="1.6" />
-              </svg>
-            </div>
-            <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
-                Clay included
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '4px', height: '100px' }}>
+            <div style={{ backgroundColor: 'var(--color-ui-series-3)', borderColor: 'var(--color-ui-series-3-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '126', justifyContent: 'space-between', padding: '7px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-3-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Mugs
               </p>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', opacity: '0.7', overflowWrap: 'anywhere' }}>
-                10 kg a month
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-3-on)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                47
+              </p>
+            </div>
+            <div style={{ backgroundColor: 'var(--color-ui-series-4)', borderColor: 'var(--color-ui-series-4-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '120', justifyContent: 'space-between', padding: '7px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-4-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Vases
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-4-on)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                44
+              </p>
+            </div>
+            <div style={{ backgroundColor: 'var(--color-ui-series-5)', borderColor: 'var(--color-ui-series-5-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '110', justifyContent: 'space-between', padding: '7px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-5-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Teapots
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-5-on)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                41
+              </p>
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '4px', height: '84px' }}>
+            <div style={{ backgroundColor: 'var(--color-ui-series-6)', borderColor: 'var(--color-ui-series-6-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '97', justifyContent: 'space-between', padding: '7px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-6-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Planters
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-6-on)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                30
+              </p>
+            </div>
+            <div style={{ backgroundColor: 'var(--color-ui-series-7)', borderColor: 'var(--color-ui-series-7-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '91', justifyContent: 'space-between', padding: '7px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-7-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Tiles
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-7-on)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                28
+              </p>
+            </div>
+            <div style={{ backgroundColor: 'var(--color-ui-series-8)', borderColor: 'var(--color-ui-series-8-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '85', justifyContent: 'space-between', padding: '7px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-8-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Jars
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-8-on)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                27
+              </p>
+            </div>
+            <div style={{ backgroundColor: 'var(--color-ui-series-9)', borderColor: 'var(--color-ui-series-9-edge)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '79', justifyContent: 'space-between', padding: '7px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-9-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Trays
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-series-9-on)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                25
               </p>
             </div>
           </div>
         </div>
-        <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', justifyContent: 'center', width: '130px' }}>
-          <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '6px' }}>
-            <div style={{ boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere' }}>
+      </div>
+    </div>
+    <div layer-name="Ticket row" style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '24px', height: '294px' }}>
+      <div layer-name="Ticket · surface" style={{ backgroundImage: 'radial-gradient(circle at 168px 0px, transparent 18px, var(--color-surface) 18px), radial-gradient(circle at 168px 100%, transparent 18px, var(--color-surface) 18px)', backgroundPosition: 'top, bottom', backgroundRepeat: 'no-repeat, no-repeat', backgroundSize: '100% 50%, 100% 50%', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '36px', minWidth: '0px', overflow: 'clip', padding: '18px', position: 'relative', width: '824px' }}>
+        <div layer-name="Code" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', justifyContent: 'space-between', width: '132px' }}>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', flexWrap: 'wrap', gap: '2px', height: '64px', width: '64px' }}>
+            <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', flexShrink: '0', height: '31px', width: '31px' }} />
+            <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
+            <div style={{ backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
+            <div style={{ backgroundColor: 'var(--color-ui-primary)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
+            <div style={{ backgroundColor: 'var(--color-ui-support-2)', boxSizing: 'border-box', flexShrink: '0', height: '14px', width: '14px' }} />
+            <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', flexShrink: '0', height: '31px', width: '31px' }} />
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Bitter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+              KC-0111-B4
+            </p>
+            <svg width="132" height="60" viewBox="0 0 132 60" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '132px', height: '60px', flexShrink: '0' }}>
+              <path d="M1 0v60M5 0v60M8 0v60M13 0v60M15 0v60M20 0v60M25 0v60M27 0v60M31 0v60M36 0v60M38 0v60M43 0v60M46 0v60M50 0v60M52 0v60M57 0v60M62 0v60M64 0v60M69 0v60M71 0v60M75 0v60M80 0v60M83 0v60M87 0v60M89 0v60M94 0v60M98 0v60M101 0v60M106 0v60M108 0v60M113 0v60M117 0v60M120 0v60M124 0v60M127 0v60M131 0v60" fill="none" stroke="var(--color-ink)" strokeWidth="2" />
+              <path d="M10.5 0v60M33.5 0v60M59.5 0v60M91.5 0v60M110.5 0v60" fill="none" stroke="var(--color-ink)" strokeWidth="3" />
+            </svg>
+          </div>
+        </div>
+        <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', justifyContent: 'space-between' }}>
+          <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '56px', fontWeight: 700, letterSpacing: '-0.04em', lineHeight: '60px', overflowWrap: 'anywhere' }}>
+                Raku night
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '14px', lineHeight: '20px', overflowWrap: 'anywhere' }}>
+                Outdoor firing · 3 h 30 min
+              </p>
+            </div>
+            <div style={{ alignItems: 'end', boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '56px', fontWeight: 700, letterSpacing: '-0.04em', lineHeight: '60px', overflowWrap: 'anywhere' }}>
+                B4
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '14px', lineHeight: '20px', overflowWrap: 'anywhere' }}>
+                Seat
+              </p>
+            </div>
+          </div>
+          <div layer-name="Ticket actions" style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
+            <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', gap: '8px', height: '32px', paddingInline: '12px' }}>
+              <svg width="14" height="14" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '14px', height: '14px', flexShrink: '0' }}>
+                <path d="M2 3h10v9H2zM2 6h10M5 1v3M9 1v3" fill="none" stroke="var(--color-ink-text)" strokeWidth="1.5" />
+              </svg>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Add to calendar
+              </p>
+            </div>
+            <div layer-name="Button" style={{ alignItems: 'center', borderColor: 'var(--color-border-strong)', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                Transfer seat
+              </p>
+            </div>
+          </div>
+          <div layer-name="Ticket cells · same in Dark" style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
+            <div style={{ backgroundColor: 'var(--color-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '12px', paddingInline: '16px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                Date
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                Jan 11
+              </p>
+            </div>
+            <div style={{ backgroundColor: 'var(--color-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '12px', paddingInline: '16px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                Doors
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                18:00
+              </p>
+            </div>
+            <div style={{ backgroundColor: 'var(--color-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '12px', paddingInline: '16px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                Guest
+              </p>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                Mika Oda
+              </p>
+            </div>
+            <div style={{ backgroundColor: 'var(--color-ui-primary-subtle)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', gap: '2px', paddingBlock: '12px', paddingInline: '16px' }}>
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
                 Clay
               </p>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
-                6 / 10 kg
+              <p style={{ boxSizing: 'border-box', color: 'var(--color-text)', fontFamily: '"Inter", system-ui', fontSize: '16px', fontWeight: 600, lineHeight: '22px', overflowWrap: 'anywhere' }}>
+                2 kg
               </p>
-            </div>
-            <div style={{ backgroundColor: 'var(--color-ui-accent-subtle)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '6px' }}>
-              <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', height: '6px', width: '60%' }} />
-            </div>
-          </div>
-          <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '6px' }}>
-            <div style={{ boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere' }}>
-                Wheel
-              </p>
-              <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
-                8 / 12 h
-              </p>
-            </div>
-            <div style={{ backgroundColor: 'var(--color-ui-accent-subtle)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '6px' }}>
-              <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', height: '6px', width: '67%' }} />
             </div>
           </div>
         </div>
+        <div layer-name="Cut line" style={{ borderLeftColor: 'var(--color-border-strong)', borderLeftStyle: 'dashed', borderLeftWidth: '2px', bottom: '18px', boxSizing: 'border-box', left: '167px', position: 'absolute', top: '18px', width: '0px' }} />
       </div>
-      <div style={{ boxSizing: 'border-box', display: 'flex', gap: '4px' }}>
-        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
-          <p style={{ boxSizing: 'border-box', color: 'var(--color-ink-text)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
-            Try a month
+      <div layer-name="Plan · accent" style={{ backgroundColor: 'var(--color-ui-accent)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexGrow: '1', justifyContent: 'space-between', padding: '18px' }}>
+        <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
+          <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '22px', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: '28px', overflowWrap: 'anywhere' }}>
+            Studio plan
           </p>
+          <div style={{ boxSizing: 'border-box', display: 'flex' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', fontWeight: 600, lineHeight: '16px', overflowWrap: 'anywhere' }}>
+              Renews Feb 1
+            </p>
+          </div>
         </div>
-        <div style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-support-1)', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
-          <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-support-1-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
-            $48 / mo
-          </p>
+        <div layer-name="Plan details" style={{ boxSizing: 'border-box', display: 'flex', gap: '16px' }}>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0px', flexDirection: 'column', flexGrow: '1', gap: '12px' }}>
+            <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
+              <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '20px', justifyContent: 'center', width: '18px' }}>
+                <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '18px', height: '18px', flexShrink: '0' }}>
+                  <circle cx="9" cy="9" r="6.5" fill="none" stroke="var(--color-ui-accent-on)" strokeWidth="1.6" />
+                  <circle cx="9" cy="9" r="2" fill="var(--color-ui-accent-on)" />
+                </svg>
+              </div>
+              <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
+                  Wheel time
+                </p>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Weekdays, open hours
+                </p>
+              </div>
+            </div>
+            <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
+              <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '20px', justifyContent: 'center', width: '18px' }}>
+                <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '18px', height: '18px', flexShrink: '0' }}>
+                  <path d="M9 2c2.5 3 4.5 5 4.5 8a4.5 4.5 0 0 1-9 0c0-1.8 1-3 2-4 .3 1.5 1 2.3 2 2.5C8 6.5 8.2 4 9 2z" fill="var(--color-ui-accent-on)" />
+                </svg>
+              </div>
+              <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
+                  First pick
+                </p>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  Of each firing
+                </p>
+              </div>
+            </div>
+            <div style={{ alignItems: 'start', boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
+              <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '20px', justifyContent: 'center', width: '18px' }}>
+                <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" style={{ display: 'inline-block', width: '18px', height: '18px', flexShrink: '0' }}>
+                  <path d="M4 6h10l-1 10H5z" fill="none" stroke="var(--color-ui-accent-on)" strokeWidth="1.6" />
+                  <path d="M6.5 6V4.5a2.5 2.5 0 0 1 5 0V6" fill="none" stroke="var(--color-ui-accent-on)" strokeWidth="1.6" />
+                </svg>
+              </div>
+              <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
+                  Clay included
+                </p>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '12px', lineHeight: '16px', overflowWrap: 'anywhere' }}>
+                  10 kg a month
+                </p>
+              </div>
+            </div>
+          </div>
+          <div layer-name="Meters" style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', width: '130px' }}>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+              <div style={{ boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                  Clay
+                </p>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                  6 / 10 kg
+                </p>
+              </div>
+              <div style={{ backgroundColor: 'var(--color-ui-accent-subtle)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '6px' }}>
+                <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', height: '6px', width: '60%' }} />
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+              <div style={{ boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on-muted)', fontFamily: '"Inter", system-ui', fontSize: '13px', lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                  Wheel
+                </p>
+                <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+                  8 / 12 h
+                </p>
+              </div>
+              <div style={{ backgroundColor: 'var(--color-ui-accent-subtle)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '6px' }}>
+                <div style={{ backgroundColor: 'var(--color-ink)', boxSizing: 'border-box', height: '6px', width: '67%' }} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '16px' }}>
+          <div layer-name="Button" style={{ alignItems: 'center', backgroundColor: 'var(--color-ui-accent-on)', boxSizing: 'border-box', display: 'flex', flexGrow: '1', height: '32px', justifyContent: 'center' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent)', fontFamily: '"Inter", system-ui', fontSize: '13px', fontWeight: 600, lineHeight: '18px', overflowWrap: 'anywhere' }}>
+              Try a month
+            </p>
+          </div>
+          <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', height: '32px' }}>
+            <p style={{ boxSizing: 'border-box', color: 'var(--color-ui-accent-on)', fontFamily: '"Inter", system-ui', fontSize: '14px', fontWeight: 600, lineHeight: '20px', overflowWrap: 'anywhere' }}>
+              $48 / mo
+            </p>
+          </div>
         </div>
       </div>
     </div>
