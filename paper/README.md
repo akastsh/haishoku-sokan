@@ -31,6 +31,6 @@ Ask your agent to "apply this palette", or run:
 node paper/apply.mjs "https://app.paper.design/file/<your file>"
 ```
 
-It reads the component's Palette and Theme, writes the palette's colors as Paper tokens (`--color-background`, `--color-ui-primary` and the rest, with `--color-dark-` copies for Dark), and draws the style guide to the right of the component. Run it again after choosing another palette: the tokens update, and the UI kit recolors in place.
+It reads the component's Palette and Theme, writes the palette's colors as Paper tokens (`--color-background`, `--color-ui-primary` and the rest, with `--color-dark-` copies for Dark), and draws the style guide to the right of the component. If the file already has a page named “Haishoku Sōkan”, the style guide goes there. Run it again after choosing another palette and the tokens update. The guide stays with its UI kit, even if you apply a palette from another page.
 
 The [Haishoku Sōkan MCP server](https://www.haishokusokan.com) gives agents the same palettes and the UI kit (`get_palette`, `get_ui_kit`) without a clone.
