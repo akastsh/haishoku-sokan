@@ -70,7 +70,7 @@
               "description": "Find palettes containing a named Wada color, with a misspelling",
               "prompt": "Which of Wada's palettes use Cerulean Blue?",
               "tools_triggered": "find_palettes",
-              "expected_behavior": "Reads Cerulean Blue as Wada's Cerulian Blue #0093a5 and lists palettes that contain it (19 across both volumes, such as II-139, II-147 and II-165)."
+              "expected_behavior": "Reads Cerulean Blue as Wada's Cerulean Blue #0093a5 and lists palettes that contain it (19 across both volumes, such as II-139, II-147 and II-165)."
             },
             {
               "description": "Browse by size and volume, or find similar palettes",

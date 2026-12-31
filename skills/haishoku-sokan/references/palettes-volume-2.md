@@ -19,7 +19,7 @@ II-012: Ivory Buff #ebd3a2 · Khaki #bc892b · Deep Lyons Blue #1c4286 · Dull B
 II-013: Pale Lemon Yellow #ffefae · Peach Red #f15a30 · Green #489b6e · Nile Blue #bce4e5 · Deep Indigo #051230
 II-014: Cameo Pink #e0b3b6 · Carmine Red #a62c37 · Seashell Pink #fdd4bd · Pinkish Cinnamon #eeb480 · Buffy Citrine #96874d · Nile Blue #bce4e5 · Deep Slate Green #112f2c
 II-015: Fresh Color #f6917e · Scarlet #cb2f43 · Olive Buff #c1c494 · Sudan Brown #a36752 · Eupatorium Purple #bf5892 · Cotinga Purple #501345
-II-016: Light Glaucous Blue #a5c8d1 · Cerulian Blue #0093a5 · Helvetia Blue #005b8d · Deep Lyons Blue #1c4286 · Grayish Lavender #b5b1d8 · Grayish Lavender Bis #c0a9b3 · Dark Soft Violet #66629c
+II-016: Light Glaucous Blue #a5c8d1 · Cerulean Blue #0093a5 · Helvetia Blue #005b8d · Deep Lyons Blue #1c4286 · Grayish Lavender #b5b1d8 · Grayish Lavender Bis #c0a9b3 · Dark Soft Violet #66629c
 II-017: Vinaceous Cinnamon #eea78c · Light Glaucous Blue #a5c8d1 · Dark Medici Blue #547076 · Deep Indigo #051230
 II-018: Eugenia Red #e2625e · Golden Yellow #f3a257 · Olive Ocher #d6b43e · Light Brownish Olive #806e4b · Chromium Green #719470 · Vandar Poels Blue #064f6e
 II-019: Ivory Buff #ebd3a2 · Deep Lyons Blue #1c4286 · Grayish Lavender #b5b1d8
@@ -80,8 +80,8 @@ II-073: Yellow Ocher #e2b540 · Cobalt Green #96d1aa · Black #111314
 II-074: Light Pinkish Cinnamon #fcc79b · Khaki #bc892b · Blue #006eb8
 II-075: Red Orange #dd4027 · Khaki #bc892b · Black #111314
 II-076: Red #a72144 · Apricot Orange #f68c50 · Cobalt Green #96d1aa · Olympic Blue #5a82b3 · Black #111314
-II-077: Vistoris Lake #6d4145 · Naples Yellow #fbe6a0 · Orange #f37420 · Chromium Green #719470 · Cerulian Blue #0093a5 · White #ffffff
-II-078: Grenadine Pink #f48067 · Madder Brown #762c19 · Pale Turtle Green #c3cd9d · Cerulian Blue #0093a5 · Black #111314
+II-077: Vistoris Lake #6d4145 · Naples Yellow #fbe6a0 · Orange #f37420 · Chromium Green #719470 · Cerulean Blue #0093a5 · White #ffffff
+II-078: Grenadine Pink #f48067 · Madder Brown #762c19 · Pale Turtle Green #c3cd9d · Cerulean Blue #0093a5 · Black #111314
 II-079: Corinthian Pink #f8b6ba · Scarlet #cb2f43 · Khaki #bc892b · Chromium Green #719470 · Dull Purplish Black #443b36 · White #ffffff
 II-080: Eosine Pink #f37f94 · Orange #f37420 · Light Porcelain Green #00908a · Calamine Blue #78cdd0
 II-081: Red #a72144 · Ivory Buff #ebd3a2 · Vinaceous Cinnamon #eea78c · Antwarp Blue #007190 · Eupatorium Purple #bf5892 · Violet Carmine #713b4c · Black #111314
@@ -107,7 +107,7 @@ II-100: Red Orange #dd4027 · Ecru #c2ae93 · Orange Yellow #fcb315 · Antwarp B
 II-101: Red Orange #dd4027 · White #ffffff · Black #111314
 II-102: Eugenia Red #e2625e · Pale Lemon Yellow #ffefae · Green #489b6e · Neutral Gray #b6bfc1 · Black #111314
 II-103: Jasper Red #eb5324 · Diamine Green #1a7444 · Blue #006eb8 · White #ffffff · Black #111314
-II-104: Light Brown Drab #b59392 · Eosine Pink #f37f94 · Pomegranate Purple #b71f57 · Sulphur Yellow #f5ecc2 · Yellow #fff200 · Cerulian Blue #0093a5 · Vandar Poels Blue #064f6e
+II-104: Light Brown Drab #b59392 · Eosine Pink #f37f94 · Pomegranate Purple #b71f57 · Sulphur Yellow #f5ecc2 · Yellow #fff200 · Cerulean Blue #0093a5 · Vandar Poels Blue #064f6e
 II-105: Naples Yellow #fbe6a0 · Salvia Blue #97acc8 · Olympic Blue #5a82b3 · White #ffffff
 II-106: Rosolanc Purple #b73f74 · Venice Green #62c6bf · Dark Slate Purple #704357 · White #ffffff
 II-107: Apricot Yellow #ffdd00 · Green #489b6e · Violet Carmine #713b4c · White #ffffff
@@ -115,8 +115,8 @@ II-108: Eosine Pink #f37f94 · Lemon Yellow #f8ed43 · Deep Violet/Plumbeous #70
 II-109: Spinel Red #f27291 · White #ffffff · Black #111314
 II-110: Olympic Blue #5a82b3 · White #ffffff · Black #111314
 II-111: Coral Red #f58e84 · Hays Russet #7c3521 · Cinnamon Buff #fdc57e · Pale Kings Blue Bis #a7d4e4 · Venice Green #62c6bf · Blue #006eb8 · White #ffffff · Neutral Gray #b6bfc1
-II-112: Red #a72144 · Sulphur Yellow #f5ecc2 · Seashell Pink #fdd4bd · Ecru #c2ae93 · Dark Greenish Glaucous #b7c2a9 · Cerulian Blue #0093a5
-II-113: Eugenia Red Bis #da525d · Spectrum Red #e31f26 · Orange Yellow #fcb315 · Turquoise Green #b5decc · Pale Kings Blue Bis #a7d4e4 · Cerulian Blue #0093a5
+II-112: Red #a72144 · Sulphur Yellow #f5ecc2 · Seashell Pink #fdd4bd · Ecru #c2ae93 · Dark Greenish Glaucous #b7c2a9 · Cerulean Blue #0093a5
+II-113: Eugenia Red Bis #da525d · Spectrum Red #e31f26 · Orange Yellow #fcb315 · Turquoise Green #b5decc · Pale Kings Blue Bis #a7d4e4 · Cerulean Blue #0093a5
 II-114: Red Orange #dd4027 · Ivory Buff #ebd3a2 · Maple #c59f6b · Violet Blue #40456a
 II-115: Hermosa Pink #f9c1ce · Spectrum Red #e31f26 · Night Green #87c540 · Antwarp Blue #007190 · White #ffffff · Black #111314
 II-116: Naples Yellow #fbe6a0 · Light Porcelain Green #00908a · Neutral Gray #b6bfc1 · Black #111314
@@ -137,12 +137,12 @@ II-130: Apricot Yellow #ffdd00 · Neutral Gray #b6bfc1 · Black #111314
 II-131: Grenadine Pink #f48067 · Yellow Ocher #e2b540 · Olympic Blue #5a82b3 · Black #111314
 II-132: Hermosa Pink #f9c1ce · Sulphur Yellow #f5ecc2 · Yellow #fff200
 II-133: Pomegranate Purple #b71f57 · Neutral Gray #b6bfc1 · Black #111314
-II-134: Spinel Red #f27291 · Sulphur Yellow #f5ecc2 · Cerulian Blue #0093a5
+II-134: Spinel Red #f27291 · Sulphur Yellow #f5ecc2 · Cerulean Blue #0093a5
 II-135: Indian Lake #c53c69 · Ivory Buff #ebd3a2 · Neutral Gray #b6bfc1
 II-136: Carmine #cc1236 · Yellow Orange #f99d1b · Diamine Green #1a7444
 II-137: Spectrum Red #e31f26 · Ivory Buff #ebd3a2 · Dull Viridian Green #009465 · White #ffffff
 II-138: Spectrum Red #e31f26 · Lemon Yellow #f8ed43 · Violet #4f4086
-II-139: Yellow #fff200 · Cerulian Blue #0093a5 · White #ffffff · Black #111314
+II-139: Yellow #fff200 · Cerulean Blue #0093a5 · White #ffffff · Black #111314
 II-140: Pompeian Red #ab2439 · Olive Buff #c1c494 · Yellow #fff200 · Violet Blue #40456a · Deep Violet/Plumbeous #70727c
 II-141: White #ffffff · Warm Gray #a1a39a · Black #111314
 II-142: Red Violet #59256a · White #ffffff · Black #111314
@@ -150,7 +150,7 @@ II-143: Indian Lake #c53c69 · Neutral Gray #b6bfc1 · Black #111314
 II-144: Green Blue #099197 · White #ffffff · Black #111314
 II-145: Eosine Pink #f37f94 · Red Orange #dd4027 · Olive Buff #c1c494 · Pale Kings Blue Bis #a7d4e4 · Neutral Gray #b6bfc1 · Black #111314
 II-146: Peach Red #f15a30 · Warm Gray #a1a39a · Slate Color #34454c
-II-147: Yellow Ocher #e2b540 · Cerulian Blue #0093a5 · White #ffffff · Black #111314
+II-147: Yellow Ocher #e2b540 · Cerulean Blue #0093a5 · White #ffffff · Black #111314
 II-148: Red Orange #dd4027 · Sulphur Yellow #f5ecc2 · Pistachio Green #648f7b · Mineral Gray #a2b0ad
 II-149: Spectrum Red #e31f26 · White #ffffff · Neutral Gray #b6bfc1 · Black #111314
 II-150: Coral Red #f58e84 · Seashell Pink #fdd4bd · Sepia #644b1e · Calamine Blue #78cdd0 · Vandar Poels Blue #064f6e
@@ -168,7 +168,7 @@ II-161: Scarlet #cb2f43 · Pistachio Green #648f7b · White #ffffff · Slate Col
 II-162: Coral Red #f58e84 · Pale Lemon Yellow #ffefae · Blackish Olive #42533e · Venice Green #62c6bf
 II-163: Old Rose #d46d7a · Olive Ocher #d6b43e · Mars Brown/Tobacco #653514 · Pale Kings Blue Bis #a7d4e4 · Violet Blue #40456a · Deep Violet/Plumbeous #70727c
 II-164: Coral Red #f58e84 · Red #a72144 · Ivory Buff #ebd3a2 · Sepia #644b1e · Dusky Madder Violet #4e1d4c
-II-165: Cream Yellow #fdbf68 · Sea Green #00b49b · Cerulian Blue #0093a5 · White #ffffff · Black #111314
+II-165: Cream Yellow #fdbf68 · Sea Green #00b49b · Cerulean Blue #0093a5 · White #ffffff · Black #111314
 II-166: Yellow #fff200 · Apricot Orange #f68c50 · Green Blue #099197 · Dark Medici Blue #547076
 II-167: Red Orange #dd4027 · Apricot Yellow #ffdd00 · Calamine Blue #78cdd0 · Dusky Green #004f46 · White #ffffff
 II-168: Sulphine Yellow #c19f2c · Vandyke Brown #4b3317 · Green Blue #099197 · White #ffffff
@@ -209,7 +209,7 @@ II-202: Ochraceous Salmon #d8a37b · Pale Kings Blue #f0f4e8 · Venice Green #62
 II-203: Hermosa Pink #f9c1ce · Light Brown Drab #b59392 · Indian Lake #c53c69 · Vandyke Brown #4b3317
 II-204: Rosolanc Purple #b73f74 · Pale Kings Blue #f0f4e8
 II-205: Scarlet #cb2f43 · Pale Kings Blue #f0f4e8 · Deep Slate Green #112f2c
-II-206: Pinkish Cinnamon #eeb480 · Yellow #fff200 · Peach Red #f15a30 · Turquoise Green #b5decc · Pale Kings Blue #f0f4e8 · Cerulian Blue #0093a5 · Grayish Lavender #b5b1d8
+II-206: Pinkish Cinnamon #eeb480 · Yellow #fff200 · Peach Red #f15a30 · Turquoise Green #b5decc · Pale Kings Blue #f0f4e8 · Cerulean Blue #0093a5 · Grayish Lavender #b5b1d8
 II-207: Pale Purplish Vinaceous #fde1dd · Khaki #bc892b · Madder Brown #762c19 · Nile Blue #bce4e5 · Grayish Lavender Bis #c0a9b3
 II-208: Eugenia Red Bis #da525d · Naples Yellow #fbe6a0 · Cinnamon Rufous #c27544 · Pale Turtle Green #c3cd9d · Chromium Green #719470 · Nile Blue #bce4e5 · Black #111314
 II-209: Pomegranate Purple #b71f57 · Golden Yellow #f3a257 · Mars Brown/Tobacco #653514 · Olympic Blue #5a82b3 · White #ffffff · Black #111314
