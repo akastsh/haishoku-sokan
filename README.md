@@ -8,6 +8,7 @@ This repository holds:
 
 - **A skill**, [`skills/haishoku-sokan`](skills/haishoku-sokan/SKILL.md). It tells the AI how to find, recommend and apply palettes, and how to credit them.
 - **The Haishoku Sōkan MCP server**, connected for you by the plugin: `https://www.haishokusokan.com/api/mcp` (Streamable HTTP, no sign-in, read-only). It searches palettes and returns them in any format. The skill works without it, from the site's public JSON, but searches better with it.
+- **The shadcn themes**, [`registry.json`](registry.json). Every palette as a [shadcn/ui](https://ui.shadcn.com) theme, 581 in all, in light and dark.
 
 Browse every palette at [haishokusokan.com](https://www.haishokusokan.com).
 
@@ -25,6 +26,10 @@ Just ask. For example:
 - "Apply palette I-012 to this project."
 
 The server also offers two prompts, `choose_palette` and `apply_palette`, which Claude Code and VS Code list as slash commands.
+
+## shadcn themes
+
+Every palette is also a theme for your shadcn/ui project, in light and dark. Preview all 581 on real components and copy the install command at [haishokusokan.com/shadcn-themes](https://www.haishokusokan.com/shadcn-themes). A theme takes its palette's number: `i-269` for I-269, `ii-018` for II-018 from Vol. 2. The full definitions are in [`registry.json`](registry.json).
 
 ## Paper
 
@@ -45,8 +50,8 @@ These records go to PostHog, for the site's own statistics. The full privacy pol
 
 ## Maintaining
 
-This repository holds only what installs: the skill, the plugin manifests, and the MCP Registry entry. The Paper component and its commands, on the `paper` branch, are built from the site's repository. The skill's evals and build scripts live with the site, beside the MCP server, and the site serves the skill over MCP from a pinned copy, so a change to the skill here is pulled there again.
+This repository holds what installs: the skill, the plugin manifests, the MCP Registry entry and the themes in `registry.json`. The Paper component and its commands, on the `paper` branch, are built from the site's repository. The skill's evals and build scripts live with the site, beside the MCP server, and the site serves the skill over MCP from a pinned copy, so a change to the skill here is pulled there again. `registry.json` is generated from the site's repository and matches the files the site serves.
 
 ## License
 
-The skill and manifests are under the [MIT license](LICENSE). The palette data keeps the credit and terms above.
+The skill and manifests are under the [MIT license](LICENSE). The palette and theme data keeps the credit and terms above.
