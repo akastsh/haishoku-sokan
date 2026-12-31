@@ -4,7 +4,7 @@ Every palette in Volume 1 (348), by Sanzō Wada, color combinations from 1933, n
 
 Each palette's page is `https://www.haishokusokan.com/palettes/N` and its JSON, with the interface colors Haishoku Sōkan derives and the contrast pairs, is `https://www.haishokusokan.com/palettes/N.json`, where N is the number without leading zeros (I-001 → `https://www.haishokusokan.com/palettes/1.json`).
 
-I-001: English Red #d96629 · Cerulian Blue #0093a5
+I-001: English Red #d96629 · Cerulean Blue #0093a5
 I-002: Yellow Orange #f99d1b · Dark Tyrian Blue #12354e
 I-003: Raw Sienna #bb7125 · Pale Lemon Yellow #ffefae
 I-004: Isabella Color #c5a56e · Red Violet #59256a
@@ -66,7 +66,7 @@ I-059: Eosine Pink #f37f94 · Citrine #b09f36
 I-060: Pale Lemon Yellow #ffefae · Dark Tyrian Blue #12354e
 I-061: Light Green Yellow #c7d14f · Cotinga Purple #501345
 I-062: Yellow #fff200 · Black #111314
-I-063: Vistoris Lake #6d4145 · Cerulian Blue #0093a5
+I-063: Vistoris Lake #6d4145 · Cerulean Blue #0093a5
 I-064: Aconite Violet #a36aa5 · Dark Soft Violet #66629c
 I-065: Sulphine Yellow #c19f2c · Calamine BLue #78cdd0
 I-066: Olive Ocher #d6b43e · Olive Green #6b7140
@@ -102,7 +102,7 @@ I-095: Hay's Russet #793327 · Dull Violet Black #0d1c43
 I-096: Yellow Ocher #e2b540 · Olive #837e31
 I-097: Corinthian Pink #f8b6ba · Etruscan Red #c55347
 I-098: Madder Brown #762c19 · Violet Blue #40456a
-I-099: Pale Lemon Yellow #ffefae · Cerulian Blue #0093a5
+I-099: Pale Lemon Yellow #ffefae · Cerulean Blue #0093a5
 I-100: Buffy Citrine #96874d · Dull Blue Violet #80719e
 I-101: Cameo Pink #e0b3b6 · Deep Lyons Blue #1c4286
 I-102: Ivory Buff #ebd3a2 · Orange Rufous #c16b27
@@ -128,7 +128,7 @@ I-121: Brown #7c4226 · Ochraceous Salmon #d8a37b · Lincoln Green #555832
 I-122: Carmine #cc1236 · Cream Yellow #fdbf68 · Benzol Green #00978d
 I-123: Coral Red #f58e84 · Lemon Yellow #f8ed43 · Taupe Brown #7a4456
 I-124: Pale Burnt Lake #802626 · Yellow Ocher #e2b540 · Olive Yellow #a6a159
-I-125: Fawn #d1b0a7 · Cerulian Blue #0093a5 · Violet Blue #40456a
+I-125: Fawn #d1b0a7 · Cerulean Blue #0093a5 · Violet Blue #40456a
 I-126: Ivory Buff #ebd3a2 · Yellow Ocher #e2b540 · Deep Lyons Blue #1c4286
 I-127: Cinnamon Buff #fdc57e · Pistachio Green #648f7b · Dark Soft Violet #66629c
 I-128: Corinthian Pink #f8b6ba · Venice Green #62c6bf · Light Mauve #9a72aa
@@ -151,7 +151,7 @@ I-144: Rosolanc Purple #b73f74 · Orange #f37420 · Black #111314
 I-145: Brown #7c4226 · Citron Yellow #b2b73e · Dull Violet Black #0d1c43
 I-146: Khaki #bc892b · Deep Grayish Olive #635a3a · Diamine Green #1a7444
 I-147: Spinel Red #f27291 · Vandyke Red #82241f · Turquoise Green #b5decc
-I-148: Olive Ocher #d6b43e · Orange Yellow #fcb315 · Cerulian Blue #0093a5
+I-148: Olive Ocher #d6b43e · Orange Yellow #fcb315 · Cerulean Blue #0093a5
 I-149: Olive Ocher #d6b43e · Orange #f37420 · Deep Slate Green #112f2c
 I-150: Seashell Pink #fdd4bd · Citron Yellow #b2b73e · Glaucous Green #b4cdc2
 I-151: Sulpher Yellow #f5ecc2 · Yellow Orange #f99d1b · Vandar Poel's Blue #064f6e
@@ -230,7 +230,7 @@ I-223: Light Brown Drab #b59392 · Ochraceous Salmon #d8a37b · Turquoise Green 
 I-224: Spinel Red #f27291 · Dark Medici Blue #547076 · Taupe Brown #7a4456
 I-225: Carmine #cc1236 · Dusky Green #004f46 · Dark Slate Purple #704357
 I-226: Vistoris Lake #6d4145 · Cream Yellow #fdbf68 · Violet #4f4086
-I-227: Hermosa Pink #f9c1ce · Light Glaucous Blue #a5c8d1 · Cerulian Blue #0093a5
+I-227: Hermosa Pink #f9c1ce · Light Glaucous Blue #a5c8d1 · Cerulean Blue #0093a5
 I-228: Carmine Red #a62c37 · Pale Lemon Yellow #ffefae · Neutral Gray #b6bfc1
 I-229: Golden Yellow #f3a257 · Deep Slate Olive #253122 · Neutral Gray #b6bfc1
 I-230: Grenadine Pink #f48067 · Turquoise Green #b5decc · Cobalt Green #96d1aa
@@ -243,7 +243,7 @@ I-236: Khaki #bc892b · Deep Lyons Blue #1c4286 · Purple Drab #84565b
 I-237: Carmine Red #a62c37 · Madder Brown #762c19 · Salvia Blue #97acc8
 I-238: Ochraceous Salmon #d8a37b · Cotinga Purple #501345 · Warm Gray #a1a39a
 I-239: Light Brown Drab #b59392 · Pyrite Yellow #cab356 · Glaucous Green #b4cdc2
-I-240: Fresh Color #f6917e · Yellow #fff200 · Cerulian Blue #0093a5
+I-240: Fresh Color #f6917e · Yellow #fff200 · Cerulean Blue #0093a5
 I-241: Red Orange #dd4027 · Pale Lemon Yellow #ffefae · Isabella Color #c5a56e · Dark Medici Blue #547076
 I-242: Eosine Pink #f37f94 · Burnt Sienna #ae5224 · Diamine Green #1a7444 · Black #111314
 I-243: Raw Sienna #bb7125 · Ivory Buff #ebd3a2 · Olive Green #6b7140 · Slate Color #34454c
@@ -267,7 +267,7 @@ I-260: Old Rose #d46d7a · Vinaceous Cinnamon #eea78c · Glaucous Green #b4cdc2 
 I-261: Red #a72144 · Pale Lemon Yellow #ffefae · Calamine BLue #78cdd0 · Warm Gray #a1a39a
 I-262: Eugenia Red | B #da525d · Ivory Buff #ebd3a2 · Citrine #b09f36 · Cossack Green #437742
 I-263: Burnt Sienna #ae5224 · Pinkish Cinnamon #eeb480 · Turquoise Green #b5decc · Slate Color #34454c
-I-264: Corinthian Pink #f8b6ba · Red Orange #dd4027 · Dark Greenish Glaucous #b7c2a9 · Cerulian Blue #0093a5
+I-264: Corinthian Pink #f8b6ba · Red Orange #dd4027 · Dark Greenish Glaucous #b7c2a9 · Cerulean Blue #0093a5
 I-265: Old Rose #d46d7a · Apricot Yellow #ffdd00 · Olive Yellow #a6a159 · Dull Violet Black #0d1c43
 I-266: Spectrum Red #e31f26 · Ivory Buff #ebd3a2 · Rainette Green #8fa071 · Benzol Green #00978d
 I-267: Cream Yellow #fdbf68 · Yellow Orange #f99d1b · Benzol Green #00978d · Blue #006eb8

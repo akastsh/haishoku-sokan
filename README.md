@@ -29,7 +29,7 @@ The server also offers two prompts, `choose_palette` and `apply_palette`, which 
 
 ## shadcn themes
 
-Every palette is also a theme for your shadcn/ui project, in light and dark. Preview all 581 on real components and copy the install command at [haishokusokan.com/shadcn-themes](https://www.haishokusokan.com/shadcn-themes). A theme takes its palette's number: `i-269` for I-269, `ii-018` for II-018 from Vol. 2. The full definitions are in [`registry.json`](registry.json).
+Every palette is also a theme for your shadcn/ui project, in light and dark. The themes need Tailwind CSS v4. Preview all 581 on real components and copy the install command at [haishokusokan.com/shadcn-themes](https://www.haishokusokan.com/shadcn-themes). A theme takes its palette's number: `i-269` for I-269, `ii-018` for II-018 from Vol. 2. The full definitions are in [`registry.json`](registry.json).
 
 ## Paper
 
@@ -37,7 +37,7 @@ The Haishoku Sōkan component for [Paper](https://paper.design) is on this repos
 
 ## Credit
 
-The Wada colors in every palette are unchanged and credited to Sanzō Wada, color combinations from the 1930s, and numbered as in *A Dictionary of Color Combinations* and its Vol. 2 (`II-` palettes). The interface colors, tints, contrast checks and readings are derived by Haishoku Sōkan from each palette's own colors; they are not Wada's. Derived values are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Wada color data comes from the [`dictionary-of-colour-combinations`](https://github.com/mattdesl/dictionary-of-colour-combinations) package (compiled by Dain M. Blodorn Kim, corrected by Matt DesLauriers) and the [`sanzo-color`](https://github.com/wassilyevich/sanzo-color) package (compiled by wassilyevich), both under the MIT license.
+The Wada colors in every palette are unchanged and credited to Sanzō Wada, color combinations from the 1930s, and numbered as in *A Dictionary of Color Combinations* and its Vol. 2 (`II-` palettes). Haishoku Sōkan derives the interface colors, tints, contrast checks and readings from each palette’s own colors, with one exception. When a palette has no red of its own, the shadcn theme’s `destructive` red comes from shadcn/ui. Derived values are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The Wada color data comes from the [`dictionary-of-colour-combinations`](https://github.com/mattdesl/dictionary-of-colour-combinations) package (compiled by Dain M. Blodorn Kim, corrected by Matt DesLauriers) and the [`sanzo-color`](https://github.com/wassilyevich/sanzo-color) package (compiled by wassilyevich), both under the MIT license.
 
 ## Privacy
 
@@ -45,6 +45,7 @@ The skill runs in your AI app and sends nothing by itself. When the AI uses the 
 
 - **MCP server.** No sign-in and no cookies. For each tool call the site records the tool, whether it succeeded (with the kind of error and the HTTP status when it didn't), how long it took, the client's name and version, the protocol version, the `X-Anthropic-Client` header, the first word of the user agent and, for `get_palette`, the palette's number and volume. It never records the rest of what was asked or the result.
 - **Pages and palette files.** When an AI agent that names itself in its user agent (such as Claude-User or ChatGPT-User) fetches a page or file, the site records the agent's name, its full user agent, the page's address, the request method, the referring site and the IP address the request came from.
+- **shadcn themes.** When a theme file is fetched from outside the site, the site records the palette's number and volume and whether the request came from the shadcn command, a browser, a crawler or another tool, with no IP address. Requests for the full list of themes are counted too, with the kind of tool that made them.
 
 These records go to PostHog, for the site's own statistics. The full privacy policy, including the website's own analytics, is at https://www.haishokusokan.com/privacy, and the terms of use at https://www.haishokusokan.com/terms.
 
@@ -54,4 +55,4 @@ This repository holds what installs: the skill, the plugin manifests, the MCP Re
 
 ## License
 
-The skill and manifests are under the [MIT license](LICENSE). The palette and theme data keeps the credit and terms above.
+The skill, the manifests and the structure and CSS of `registry.json` are under the [MIT license](LICENSE). Derived color values are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The notices for the Wada color data are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
