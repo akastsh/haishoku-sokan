@@ -33,4 +33,10 @@ node paper/apply.mjs "https://app.paper.design/file/<your file>"
 
 It reads the component's Palette and Theme, writes the palette's colors as Paper tokens (`--color-background`, `--color-ui-primary` and the rest, with `--color-dark-` copies for Dark), and draws the style guide to the right of the component. If the file already has a page named “Haishoku Sōkan”, the style guide goes there. Run it again after choosing another palette and the tokens update. The guide stays with its UI kit, even if you apply a palette from another page.
 
+`kit.mjs draw` now draws the UI kit with Paper components for buttons, tags, order rows and cards. A file with the earlier kit keeps it until you run `node paper/kit.mjs draw <fileId>`.
+
+Choose **Medium** or **Large** for a button with a label. Turn on **Icon only** for a square button. Match **Sits on** to the card’s **Background**. Dark primary and dark support cards keep neutral outlines for contrast. On Pale accent, use a solid button.
+
+To move an order row, select it and press the up or down arrow key. In Paper, dropping a row on another puts it inside. After you change a placed card’s **Background**, choose its new secondary text color under **Selection colors** and set **Sits on** for each button inside.
+
 The [Haishoku Sōkan MCP server](https://www.haishokusokan.com) gives agents the same palettes and the UI kit (`get_palette`, `get_ui_kit`) without a clone.
